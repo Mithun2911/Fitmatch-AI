@@ -2,6 +2,18 @@
 
 **Cross-brand clothing size and fit recommendation platform.**
 
+[![CI](https://github.com/Mithun2911/Fitmatch-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/Mithun2911/Fitmatch-AI/actions/workflows/ci.yml)
+[![Showcase site](https://github.com/Mithun2911/Fitmatch-AI/actions/workflows/pages.yml/badge.svg)](https://github.com/Mithun2911/Fitmatch-AI/actions/workflows/pages.yml)
+![License](https://img.shields.io/github/license/Mithun2911/Fitmatch-AI?color=black)
+![Python](https://img.shields.io/badge/python-3.11%2B-black)
+![React](https://img.shields.io/badge/react-18-black)
+![Tests](https://img.shields.io/badge/backend%20tests-36-black)
+
+[**Live showcase**](https://mithun2911.github.io/Fitmatch-AI/) ·
+[How the engine decides](docs/recommendation-engine.md) ·
+[API reference](docs/api.md) ·
+[Architecture](docs/architecture.md)
+
 A Medium at H&M is not a Medium at Zara. FitMatch AI takes your body
 measurements and the fit you actually want, compares them against each brand's
 **finished garment measurements**, and tells you which size to buy — with the
@@ -56,6 +68,30 @@ comparison goes **label → garment measurement → body measurement**.
 | **Recommendations** | Stored server-side with the exact inputs, alternatives and component scores; save/unsave and post-purchase fit feedback |
 | **Admin** | Create brands, add/edit/delete size-chart rows, mark rows verified with a source URL and verification date, coverage and data-quality reporting |
 | **Fit guide** | Public and in-app reference for all eight fits, including how each differs from the others |
+
+## Showcase site
+
+The [`site/`](site/) folder is a standalone, dependency-free case-study page:
+what the product does, an interactive demo, the architecture and an honest list
+of limitations. It is published to GitHub Pages by
+[`.github/workflows/pages.yml`](.github/workflows/pages.yml) at
+**<https://mithun2911.github.io/Fitmatch-AI/>**.
+
+The demo on that page shows real engine output for 4 body shapes × 8 fits ×
+8 brands. A static page cannot call FastAPI, so instead of re-implementing the
+scoring in JavaScript, [`scripts/build_showcase_data.py`](scripts/build_showcase_data.py)
+asks the running API and stores the answers in `site/data/demo.json`. To refresh
+it after changing the engine or the catalog:
+
+```bash
+# with the API running on 127.0.0.1:8000
+python scripts/build_showcase_data.py
+```
+
+Serve the page locally with any static server, for example
+`python -m http.server 4321 --bind 127.0.0.1` from inside `site/`.
+
+![Showcase site — interactive demo](docs/screenshots/showcase-demo.png)
 
 ## Screenshots
 
@@ -382,8 +418,9 @@ a separate module.
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Never commit `.env` files, API keys or
-real user measurements.
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+Never commit `.env` files, API keys or real user measurements. Security issues go
+through [SECURITY.md](SECURITY.md), not a public issue.
 
 ## License
 

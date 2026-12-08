@@ -1,0 +1,50 @@
+name: Bug report
+description: Something behaves incorrectly — a wrong size, a broken screen, a failed request.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please never paste real body measurements or
+        credentials — use round numbers.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you saw, and what you expected instead.
+      placeholder: Asked for a size at H&M with a 38 in chest and got XS.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Register and save measurements 38 / 17 / 32 / 70 in
+        2. Open Find my size, choose T-Shirts → H&M → Regular
+        3. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Recommendation engine (scoring, confidence, explanation)
+        - Frontend (layout, interaction, accessibility)
+        - API (request/response, validation, auth)
+        - Database / seeding
+        - Documentation
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: Windows 11, Python 3.11.9, Node 20, Chrome 131
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant output
+      description: Error text, stack trace or the API response body.
+      render: shell

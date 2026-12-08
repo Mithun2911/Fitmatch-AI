@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FitMatch AI — buy the right size the first time</title>
+    <meta
+      name="description"
+      content="FitMatch AI turns body measurements and a brand's finished garment measurements into a size recommendation you can actually check — every number explained, every result scored, every gap admitted."
+    />
+    <meta name="theme-color" content="#0b0b0c" />
+    <meta property="og:title" content="FitMatch AI — buy the right size the first time" />
+    <meta
+      property="og:description"
+      content="Cross-brand size recommendations from real measurements, with per-dimension ease, weighted scores and an honest confidence figure."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="nav">
+      <div class="wrap nav-inner">
+        <a class="brand" href="#top" aria-label="FitMatch AI, home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>FitMatch <em>AI</em></span>
+        </a>
+        <nav aria-label="Sections">
+          <a href="#demo">Live demo</a>
+          <a href="#how">How it works</a>
+          <a href="#engineering">Engineering</a>
+          <a href="#honesty">Limits</a>
+        </nav>
+        <a class="btn btn-ghost nav-cta" href="https://github.com/Mithun2911/Fitmatch-AI">
+          <svg viewBox="0 0 16 16" aria-hidden="true" width="15" height="15"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+          Source
+        </a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="wrap">
+          <p class="eyebrow">Size recommendation · React + FastAPI</p>
+          <h1>
+            Buy the right size<br />
+            <span class="serif">the first time.</span>
+          </h1>
+          <p class="lede">
+            A Medium at H&amp;M is not a Medium at Zara. FitMatch AI compares your
+            measurements against each brand's <em>finished garment</em> measurements
+            and tells you which size to buy — with the centimetres, the scoring and
+            an honest confidence figure attached.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#demo">Try the demo<svg viewBox="0 0 16 16" aria-hidden="true" width="14" height="14"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+            <a class="btn btn-ghost" href="#how">See how it decides</a>
+          </div>
+          <ul class="chips" aria-label="Project facts">
+            <li>36 backend tests</li>
+            <li>8 brands · 480 chart rows</li>
+            <li>Engine is pure &amp; deterministic</li>
+            <li>MIT licensed</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="strip" aria-label="The problem">
+        <div class="wrap grid-3">
+          <article class="mini">
+            <h2>Sizes aren't standard</h2>
+            <p>Two brands label the same chest measurement differently, and grading changes between seasons.</p>
+          </article>
+          <article class="mini">
+            <h2>Charts lie by omission</h2>
+            <p>Size guides publish body measurements or garment measurements and rarely say which one you're reading.</p>
+          </article>
+          <article class="mini">
+            <h2>"Slim" means nothing</h2>
+            <p>Fit words describe how much room a garment leaves — but every brand means something slightly different.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Interactive demo ------------------------------------------------- -->
+      <section class="section" id="demo">
+        <div class="wrap">
+          <header class="section-head">
+            <p class="eyebrow">Live demo</p>
+            <h2>The engine, answering for eight brands at once</h2>
+            <p class="section-sub">
+              Pick a body and a fit. Every size, score and sentence below came out of
+              the Python engine in this repository — these are captured answers, not
+              rules re-implemented in the browser.
+            </p>
+          </header>
+
+          <div class="controls">
+            <div class="control-group" role="group" aria-labelledby="profile-label">
+              <span class="control-label" id="profile-label">Body</span>
+              <div class="seg" id="profile-buttons"></div>
+            </div>
+            <div class="control-group" role="group" aria-labelledby="fit-label">
+              <span class="control-label" id="fit-label">Wanted fit</span>
+              <div class="seg" id="fit-buttons"></div>
+            </div>
+          </div>
+
+          <p class="demo-meta" id="demo-meta"></p>
+
+          <div class="results" id="results" aria-live="polite" aria-busy="true">
+            <p class="loading">Loading captured results…</p>
+          </div>
+
+          <p class="fineprint">
+            Measured on a T-shirt. Chest ease is garment minus body. Scores and
+            confidence are the engine's own values; catalog measurements are
+            illustrative sample data, not official brand charts.
+          </p>
+        </div>
+      </section>
+
+      <!-- How it works ----------------------------------------------------- -->
+      <section class="section section-alt" id="how">
+        <div class="wrap">
+          <header class="section-head">
+            <p class="eyebrow">How it works</p>
+            <h2>Four steps, no black box</h2>
+          </header>
+
+          <ol class="steps">
+            <li>
+              <span class="step-n">01</span>
+              <h3>Collect the body</h3>
+              <p>Chest, shoulder, waist and height — typed in inches or centimetres and normalised to cm server-side.</p>
+            </li>
+            <li>
+              <span class="step-n">02</span>
+              <h3>Look up the garment</h3>
+              <p>Each brand's finished measurement per category, size and fit. Never a label compared to a label.</p>
+            </li>
+            <li>
+              <span class="step-n">03</span>
+              <h3>Compute the ease</h3>
+              <p>Garment minus body per dimension, scored against the tolerance band of the fit you asked for.</p>
+            </li>
+            <li>
+              <span class="step-n">04</span>
+              <h3>Explain the call</h3>
+              <p>Weighted score, the size either side, missing-data penalties and a confidence figure — all shown.</p>
+            </li>
+          </ol>
+
+          <div class="worked">
+            <div class="worked-copy">
+              <h3>A real answer, taken apart</h3>
+              <p>
+                Chest 38 in (96.5 cm), Regular Fit, H&amp;M T-shirt. Size M puts
+                <strong>41.7 in</strong> of garment around a 38 in chest —
+                <strong>3.7 in of ease</strong>, inside the 9–18 cm band that defines a
+                regular cut. Size S leaves 1.4 in and size L leaves 6.1 in: both score
+                lower.
+              </p>
+              <p class="worked-note">
+                Same body, different brand, different letter — that is the entire point.
+              </p>
+            </div>
+            <table class="ease-table">
+              <caption class="sr-only">Chest ease for three sizes of an H&amp;M T-shirt</caption>
+              <thead>
+                <tr><th scope="col">Size</th><th scope="col">Garment chest</th><th scope="col">Ease</th><th scope="col">Verdict</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">S</th><td>39.4 in</td><td>1.4 in</td><td class="bad">Below band</td></tr>
+                <tr class="is-best"><th scope="row">M</th><td>41.7 in</td><td>3.7 in</td><td class="good">Best match</td></tr>
+                <tr><th scope="row">L</th><td>44.1 in</td><td>6.1 in</td><td class="warn">Past sweet spot</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Screenshots ------------------------------------------------------ -->
+      <section class="section" id="screens">
+        <div class="wrap">
+          <header class="section-head">
+            <p class="eyebrow">The product</p>
+            <h2>What the app actually looks like</h2>
+          </header>
+          <div class="shots">
+            <figure>
+              <img src="assets/find-my-size.png" alt="Find My Size screen showing a size M recommendation with confidence and measurements" loading="lazy" />
+              <figcaption>Find My Size — recommendation, reasoning and confidence.</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/compare.png" alt="Compare screen showing the same body across four brands" loading="lazy" />
+              <figcaption>Compare — the same body across brands, best match marked.</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/dashboard.png" alt="Dashboard with measurement snapshot and profile completion" loading="lazy" />
+              <figcaption>Dashboard — measurements, completion and history.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Engineering ------------------------------------------------------ -->
+      <section class="section section-alt" id="engineering">
+        <div class="wrap">
+          <header class="section-head">
+            <p class="eyebrow">Engineering</p>
+            <h2>Built to be reviewed</h2>
+            <p class="section-sub">
+              A full-stack build where the interesting part is the boundary: all
+              scoring lives in one pure module, so it can be tested without a
+              database and every number on screen can be traced back to it.
+            </p>
+          </header>
+
+          <div class="arch" aria-label="Architecture">
+            <div class="arch-row">
+              <span class="arch-tag">Browser</span>
+              <span>React 18 · TypeScript (strict) · Vite · Tailwind</span>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">↓ JSON / Bearer JWT</div>
+            <div class="arch-row main">
+              <span class="arch-tag">FastAPI</span>
+              <span>routes → services → models</span>
+            </div>
+            <div class="arch-split">
+              <div><code>engine.py</code><small>pure scoring, no DB, no randomness</small></div>
+              <div><code>recommendation_service.py</code><small>DB ⇄ engine orchestration</small></div>
+              <div><code>fit_reference.py</code><small>ease bands &amp; weights, as data</small></div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">↓</div>
+            <div class="arch-row">
+              <span class="arch-tag">Database</span>
+              <span>SQLAlchemy 2.0 · SQLite locally, PostgreSQL in production · 12 tables</span>
+            </div>
+          </div>
+
+          <div class="eng-grid">
+            <article>
+              <h3>Deterministic core</h3>
+              <p>The engine takes a body and chart rows and returns a payload. Same input, same output — which is why 36 tests can pin its behaviour exactly.</p>
+            </article>
+            <article>
+              <h3>Explanations are computed</h3>
+              <p>Every sentence is assembled from the numbers that produced the score, not from a template of adjectives. If the data is missing, the sentence says so.</p>
+            </article>
+            <article>
+              <h3>Honest confidence</h3>
+              <p>Confidence blends the score with data provenance and profile completeness. Sample data is capped at 88%, verified data at 98% — never 100%.</p>
+            </article>
+            <article>
+              <h3>Security basics done properly</h3>
+              <p>PBKDF2-HMAC-SHA256 with per-password salts, HS256 JWTs, per-user data isolation on every query, admin-only routes and Pydantic validation.</p>
+            </article>
+          </div>
+
+          <div class="stack-list">
+            <span>Python 3.11</span><span>FastAPI</span><span>SQLAlchemy 2.0</span><span>Pydantic v2</span>
+            <span>Pytest</span><span>React 18</span><span>TypeScript</span><span>Vite</span>
+            <span>Tailwind</span><span>Vitest</span><span>SQLite / PostgreSQL</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Honesty ---------------------------------------------------------- -->
+      <section class="section" id="honesty">
+        <div class="wrap">
+          <header class="section-head">
+            <p class="eyebrow">Limits</p>
+            <h2>What this deliberately does not claim</h2>
+          </header>
+          <div class="honest">
+            <div>
+              <h3>No "AI" beyond the name</h3>
+              <p>Nothing here is a neural network. It is a weighted, explainable rule system — the kind you can argue with, audit and correct.</p>
+            </div>
+            <div>
+              <h3>No invented brand data</h3>
+              <p>The 480 seeded rows are generated sample data, labelled as such in the API, the UI and the admin coverage report. No measurement is attributed to a brand as official.</p>
+            </div>
+            <div>
+              <h3>No silent guesses</h3>
+              <p>Women's charts exist in the schema but no women's measurements are loaded — the interface says that instead of substituting men's numbers.</p>
+            </div>
+            <div>
+              <h3>No fake accuracy</h3>
+              <p>Confidence describes the quality of the data behind an answer, not the probability a garment fits. The interface says that too.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta">
+        <div class="wrap cta-inner">
+          <div>
+            <h2 class="serif">Read the code, or run it in two commands.</h2>
+            <pre><code>cd backend &amp;&amp; pip install -r requirements.txt &amp;&amp; uvicorn app.main:app --reload
+cd frontend &amp;&amp; npm install &amp;&amp; npm run dev</code></pre>
+          </div>
+          <a class="btn btn-solid" href="https://github.com/Mithun2911/Fitmatch-AI">Open the repository
+            <svg viewBox="0 0 16 16" aria-hidden="true" width="14" height="14"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10M9 4l4 4-4 4"/></svg>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-inner">
+        <p>FitMatch AI · MIT licensed · Sizes are estimates, not a guarantee of fit.</p>
+        <p>
+          <a href="https://github.com/Mithun2911/Fitmatch-AI">Repository</a>
+          <a href="https://github.com/Mithun2911/Fitmatch-AI/blob/main/README.md">Docs</a>
+          <a href="https://github.com/Mithun2911/Fitmatch-AI/issues">Issues</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

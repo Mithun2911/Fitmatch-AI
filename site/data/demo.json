@@ -1,0 +1,3091 @@
+{
+ "generated_from": "POST /api/compare against the seeded catalog",
+ "note": "Captured offline from the real FastAPI engine so the static page can show genuine output. Catalog measurements are illustrative sample data.",
+ "category": "T-Shirts",
+ "profiles": [
+  {
+   "key": "slim",
+   "label": "Slim build",
+   "chest": 36,
+   "shoulder": 16.5,
+   "waist": 30,
+   "height": 70
+  },
+  {
+   "key": "medium",
+   "label": "Medium build",
+   "chest": 38,
+   "shoulder": 17,
+   "waist": 32,
+   "height": 70
+  },
+  {
+   "key": "broad",
+   "label": "Broad chest",
+   "chest": 41,
+   "shoulder": 18,
+   "waist": 35,
+   "height": 71
+  },
+  {
+   "key": "xl",
+   "label": "Large build",
+   "chest": 44,
+   "shoulder": 19,
+   "waist": 38,
+   "height": 71
+  }
+ ],
+ "fits": [
+  {
+   "key": "slim",
+   "label": "Slim Fit"
+  },
+  {
+   "key": "regular",
+   "label": "Regular Fit"
+  },
+  {
+   "key": "relaxed",
+   "label": "Relaxed Fit"
+  },
+  {
+   "key": "oversized",
+   "label": "Oversized Fit"
+  },
+  {
+   "key": "boxy",
+   "label": "Boxy Fit"
+  },
+  {
+   "key": "athletic",
+   "label": "Athletic Fit"
+  },
+  {
+   "key": "skinny",
+   "label": "Skinny Fit"
+  },
+  {
+   "key": "straight",
+   "label": "Straight Fit"
+  }
+ ],
+ "results": {
+  "slim": {
+   "slim": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "XS",
+      "score": 75,
+      "confidence": 81,
+      "fit": "Straight Fit",
+      "ease_in": 1.8,
+      "reason": "Your chest measures 36 in. Size XS measures 37.8 in around the chest, which is 1.8 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "S",
+      "score": 74,
+      "confidence": 80,
+      "fit": "Regular Fit",
+      "ease_in": 3.4,
+      "reason": "Your chest measures 36 in. Size S measures 39.4 in around the chest, which is 3.4 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "XS",
+      "score": 74,
+      "confidence": 80,
+      "fit": "Regular Fit",
+      "ease_in": 1.4,
+      "reason": "Your chest measures 36 in. Size XS measures 37.4 in around the chest, which is 1.4 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "XS",
+      "score": 90,
+      "confidence": 88,
+      "fit": "Athletic Fit",
+      "ease_in": 3.0,
+      "reason": "Your chest measures 36 in. Size XS measures 38.9 in around the chest, which is 3 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "M",
+      "score": 83,
+      "confidence": 86,
+      "fit": "Slim Fit",
+      "ease_in": 2.5,
+      "reason": "Your chest measures 36 in. Size M measures 38.5 in around the chest, which is 2.5 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "S",
+      "score": 82,
+      "confidence": 86,
+      "fit": "Slim Fit",
+      "ease_in": 1.4,
+      "reason": "Your chest measures 36 in. Size S measures 37.4 in around the chest, which is 1.4 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "S",
+      "score": 75,
+      "confidence": 81,
+      "fit": "Regular Fit",
+      "ease_in": 3.0,
+      "reason": "Your chest measures 36 in. Size S measures 39 in around the chest, which is 3 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "M",
+      "score": 82,
+      "confidence": 85,
+      "fit": "Slim Fit",
+      "ease_in": 3.0,
+      "reason": "Your chest measures 36 in. Size M measures 38.9 in around the chest, which is 3 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     }
+    ]
+   },
+   "regular": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "S",
+      "score": 82,
+      "confidence": 86,
+      "fit": "Regular Fit",
+      "ease_in": 3.8,
+      "reason": "Your chest measures 36 in. Size S measures 39.8 in around the chest, which is 3.8 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "M",
+      "score": 83,
+      "confidence": 86,
+      "fit": "Regular Fit",
+      "ease_in": 5.7,
+      "reason": "Your chest measures 36 in. Size M measures 41.7 in around the chest, which is 5.7 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "S",
+      "score": 82,
+      "confidence": 85,
+      "fit": "Regular Fit",
+      "ease_in": 3.8,
+      "reason": "Your chest measures 36 in. Size S measures 39.8 in around the chest, which is 3.8 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "S",
+      "score": 90,
+      "confidence": 88,
+      "fit": "Athletic Fit",
+      "ease_in": 5.4,
+      "reason": "Your chest measures 36 in. Size S measures 41.3 in around the chest, which is 5.4 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "M",
+      "score": 85,
+      "confidence": 87,
+      "fit": "Regular Fit",
+      "ease_in": 4.5,
+      "reason": "Your chest measures 36 in. Size M measures 40.5 in around the chest, which is 4.5 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "M",
+      "score": 83,
+      "confidence": 86,
+      "fit": "Regular Fit",
+      "ease_in": 5.7,
+      "reason": "Your chest measures 36 in. Size M measures 41.7 in around the chest, which is 5.7 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "M",
+      "score": 85,
+      "confidence": 87,
+      "fit": "Regular Fit",
+      "ease_in": 5.3,
+      "reason": "Your chest measures 36 in. Size M measures 41.3 in around the chest, which is 5.3 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "M",
+      "score": 85,
+      "confidence": 87,
+      "fit": "Regular Fit",
+      "ease_in": 4.9,
+      "reason": "Your chest measures 36 in. Size M measures 40.9 in around the chest, which is 4.9 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     }
+    ]
+   },
+   "relaxed": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "M",
+      "score": 85,
+      "confidence": 87,
+      "fit": "Straight Fit",
+      "ease_in": 6.6,
+      "reason": "Your chest measures 36 in. Size M measures 42.6 in around the chest, which is 6.6 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "M",
+      "score": 85,
+      "confidence": 87,
+      "fit": "Relaxed Fit",
+      "ease_in": 8.5,
+      "reason": "Your chest measures 36 in. Size M measures 44.5 in around the chest, which is 8.5 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "S",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Relaxed Fit",
+      "ease_in": 6.5,
+      "reason": "Your chest measures 36 in. Size S measures 42.5 in around the chest, which is 6.5 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "M",
+      "score": 89,
+      "confidence": 88,
+      "fit": "Athletic Fit",
+      "ease_in": 7.8,
+      "reason": "Your chest measures 36 in. Size M measures 43.7 in around the chest, which is 7.8 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "L",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Regular Fit",
+      "ease_in": 6.8,
+      "reason": "Your chest measures 36 in. Size L measures 42.8 in around the chest, which is 6.8 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "L",
+      "score": 83,
+      "confidence": 86,
+      "fit": "Regular Fit",
+      "ease_in": 8.1,
+      "reason": "Your chest measures 36 in. Size L measures 44.1 in around the chest, which is 8.1 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "L",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Regular Fit",
+      "ease_in": 7.7,
+      "reason": "Your chest measures 36 in. Size L measures 43.7 in around the chest, which is 7.7 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "L",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Regular Fit",
+      "ease_in": 7.2,
+      "reason": "Your chest measures 36 in. Size L measures 43.2 in around the chest, which is 7.2 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     }
+    ]
+   },
+   "oversized": {
+    "best_brand": "Uniqlo",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "L",
+      "score": 83,
+      "confidence": 86,
+      "fit": "Straight Fit",
+      "ease_in": 8.9,
+      "reason": "Your chest measures 36 in. Size L measures 44.9 in around the chest, which is 8.9 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "L",
+      "score": 84,
+      "confidence": 86,
+      "fit": "Relaxed Fit",
+      "ease_in": 10.9,
+      "reason": "Your chest measures 36 in. Size L measures 46.9 in around the chest, which is 10.9 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "M",
+      "score": 83,
+      "confidence": 86,
+      "fit": "Relaxed Fit",
+      "ease_in": 8.9,
+      "reason": "Your chest measures 36 in. Size M measures 44.9 in around the chest, which is 8.9 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "L",
+      "score": 85,
+      "confidence": 88,
+      "fit": "Athletic Fit",
+      "ease_in": 10.2,
+      "reason": "Your chest measures 36 in. Size L measures 46.1 in around the chest, which is 10.2 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "XL",
+      "score": 83,
+      "confidence": 86,
+      "fit": "Regular Fit",
+      "ease_in": 9.1,
+      "reason": "Your chest measures 36 in. Size XL measures 45.1 in around the chest, which is 9.1 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "XL",
+      "score": 82,
+      "confidence": 85,
+      "fit": "Regular Fit",
+      "ease_in": 10.5,
+      "reason": "Your chest measures 36 in. Size XL measures 46.5 in around the chest, which is 10.5 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "M",
+      "score": 88,
+      "confidence": 88,
+      "fit": "Oversized Fit",
+      "ease_in": 11.2,
+      "reason": "Your chest measures 36 in. Size M measures 47.2 in around the chest, which is 11.2 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "XL",
+      "score": 83,
+      "confidence": 86,
+      "fit": "Regular Fit",
+      "ease_in": 9.5,
+      "reason": "Your chest measures 36 in. Size XL measures 45.5 in around the chest, which is 9.5 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     }
+    ]
+   },
+   "boxy": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "M",
+      "score": 80,
+      "confidence": 84,
+      "fit": "Straight Fit",
+      "ease_in": 6.6,
+      "reason": "Your chest measures 36 in. Size M measures 42.6 in around the chest, which is 6.6 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "S",
+      "score": 80,
+      "confidence": 84,
+      "fit": "Relaxed Fit",
+      "ease_in": 6.1,
+      "reason": "Your chest measures 36 in. Size S measures 42.1 in around the chest, which is 6.1 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "S",
+      "score": 80,
+      "confidence": 84,
+      "fit": "Relaxed Fit",
+      "ease_in": 6.5,
+      "reason": "Your chest measures 36 in. Size S measures 42.5 in around the chest, which is 6.5 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "M",
+      "score": 85,
+      "confidence": 87,
+      "fit": "Athletic Fit",
+      "ease_in": 7.8,
+      "reason": "Your chest measures 36 in. Size M measures 43.7 in around the chest, which is 7.8 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "L",
+      "score": 78,
+      "confidence": 83,
+      "fit": "Regular Fit",
+      "ease_in": 6.8,
+      "reason": "Your chest measures 36 in. Size L measures 42.8 in around the chest, which is 6.8 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "M",
+      "score": 78,
+      "confidence": 83,
+      "fit": "Regular Fit",
+      "ease_in": 5.7,
+      "reason": "Your chest measures 36 in. Size M measures 41.7 in around the chest, which is 5.7 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "XS",
+      "score": 81,
+      "confidence": 85,
+      "fit": "Oversized Fit",
+      "ease_in": 6.6,
+      "reason": "Your chest measures 36 in. Size XS measures 42.6 in around the chest, which is 6.6 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "L",
+      "score": 78,
+      "confidence": 83,
+      "fit": "Regular Fit",
+      "ease_in": 7.2,
+      "reason": "Your chest measures 36 in. Size L measures 43.2 in around the chest, which is 7.2 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     }
+    ]
+   },
+   "athletic": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "S",
+      "score": 77,
+      "confidence": 82,
+      "fit": "Regular Fit",
+      "ease_in": 3.8,
+      "reason": "Your chest measures 36 in. Size S measures 39.8 in around the chest, which is 3.8 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "M",
+      "score": 77,
+      "confidence": 82,
+      "fit": "Regular Fit",
+      "ease_in": 5.7,
+      "reason": "Your chest measures 36 in. Size M measures 41.7 in around the chest, which is 5.7 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "S",
+      "score": 77,
+      "confidence": 82,
+      "fit": "Regular Fit",
+      "ease_in": 3.8,
+      "reason": "Your chest measures 36 in. Size S measures 39.8 in around the chest, which is 3.8 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "XS",
+      "score": 85,
+      "confidence": 87,
+      "fit": "Athletic Fit",
+      "ease_in": 3.0,
+      "reason": "Your chest measures 36 in. Size XS measures 38.9 in around the chest, which is 3 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "M",
+      "score": 80,
+      "confidence": 84,
+      "fit": "Regular Fit",
+      "ease_in": 4.5,
+      "reason": "Your chest measures 36 in. Size M measures 40.5 in around the chest, which is 4.5 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "M",
+      "score": 78,
+      "confidence": 83,
+      "fit": "Slim Fit",
+      "ease_in": 3.8,
+      "reason": "Your chest measures 36 in. Size M measures 39.8 in around the chest, which is 3.8 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "M",
+      "score": 79,
+      "confidence": 83,
+      "fit": "Regular Fit",
+      "ease_in": 5.3,
+      "reason": "Your chest measures 36 in. Size M measures 41.3 in around the chest, which is 5.3 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "M",
+      "score": 80,
+      "confidence": 84,
+      "fit": "Regular Fit",
+      "ease_in": 4.9,
+      "reason": "Your chest measures 36 in. Size M measures 40.9 in around the chest, which is 4.9 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     }
+    ]
+   },
+   "skinny": {
+    "best_brand": "Roadster",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "XS",
+      "score": 73,
+      "confidence": 80,
+      "fit": "Regular Fit",
+      "ease_in": 1.4,
+      "reason": "Your chest measures 36 in. Size XS measures 37.4 in around the chest, which is 1.4 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "XS",
+      "score": 72,
+      "confidence": 79,
+      "fit": "Regular Fit",
+      "ease_in": 1.0,
+      "reason": "Your chest measures 36 in. Size XS measures 37 in around the chest, which is 1 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "XS",
+      "score": 73,
+      "confidence": 80,
+      "fit": "Regular Fit",
+      "ease_in": 1.4,
+      "reason": "Your chest measures 36 in. Size XS measures 37.4 in around the chest, which is 1.4 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "XS",
+      "score": 77,
+      "confidence": 82,
+      "fit": "Athletic Fit",
+      "ease_in": 3.0,
+      "reason": "Your chest measures 36 in. Size XS measures 38.9 in around the chest, which is 3 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "S",
+      "score": 77,
+      "confidence": 82,
+      "fit": "Slim Fit",
+      "ease_in": 0.2,
+      "reason": "Your chest measures 36 in. Size S measures 36.2 in around the chest, which is 0.2 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "S",
+      "score": 79,
+      "confidence": 83,
+      "fit": "Slim Fit",
+      "ease_in": 1.4,
+      "reason": "Your chest measures 36 in. Size S measures 37.4 in around the chest, which is 1.4 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "XS",
+      "score": 72,
+      "confidence": 79,
+      "fit": "Regular Fit",
+      "ease_in": 0.7,
+      "reason": "Your chest measures 36 in. Size XS measures 36.7 in around the chest, which is 0.7 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "S",
+      "score": 78,
+      "confidence": 83,
+      "fit": "Slim Fit",
+      "ease_in": 0.6,
+      "reason": "Your chest measures 36 in. Size S measures 36.6 in around the chest, which is 0.6 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     }
+    ]
+   },
+   "straight": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "S",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Straight Fit",
+      "ease_in": 4.2,
+      "reason": "Your chest measures 36 in. Size S measures 40.2 in around the chest, which is 4.2 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "M",
+      "score": 81,
+      "confidence": 85,
+      "fit": "Regular Fit",
+      "ease_in": 5.7,
+      "reason": "Your chest measures 36 in. Size M measures 41.7 in around the chest, which is 5.7 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "M",
+      "score": 79,
+      "confidence": 84,
+      "fit": "Regular Fit",
+      "ease_in": 6.2,
+      "reason": "Your chest measures 36 in. Size M measures 42.2 in around the chest, which is 6.2 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "S",
+      "score": 88,
+      "confidence": 88,
+      "fit": "Athletic Fit",
+      "ease_in": 5.4,
+      "reason": "Your chest measures 36 in. Size S measures 41.3 in around the chest, which is 5.4 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "M",
+      "score": 80,
+      "confidence": 84,
+      "fit": "Regular Fit",
+      "ease_in": 4.5,
+      "reason": "Your chest measures 36 in. Size M measures 40.5 in around the chest, which is 4.5 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "M",
+      "score": 80,
+      "confidence": 84,
+      "fit": "Regular Fit",
+      "ease_in": 5.7,
+      "reason": "Your chest measures 36 in. Size M measures 41.7 in around the chest, which is 5.7 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "M",
+      "score": 81,
+      "confidence": 85,
+      "fit": "Regular Fit",
+      "ease_in": 5.3,
+      "reason": "Your chest measures 36 in. Size M measures 41.3 in around the chest, which is 5.3 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "M",
+      "score": 80,
+      "confidence": 84,
+      "fit": "Regular Fit",
+      "ease_in": 4.9,
+      "reason": "Your chest measures 36 in. Size M measures 40.9 in around the chest, which is 4.9 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     }
+    ]
+   }
+  },
+  "medium": {
+   "slim": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "S",
+      "score": 77,
+      "confidence": 82,
+      "fit": "Regular Fit",
+      "ease_in": 1.8,
+      "reason": "Your chest measures 38 in. Size S measures 39.8 in around the chest, which is 1.8 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "S",
+      "score": 76,
+      "confidence": 82,
+      "fit": "Regular Fit",
+      "ease_in": 1.4,
+      "reason": "Your chest measures 38 in. Size S measures 39.4 in around the chest, which is 1.4 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "S",
+      "score": 76,
+      "confidence": 82,
+      "fit": "Regular Fit",
+      "ease_in": 1.8,
+      "reason": "Your chest measures 38 in. Size S measures 39.8 in around the chest, which is 1.8 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "XS",
+      "score": 87,
+      "confidence": 88,
+      "fit": "Athletic Fit",
+      "ease_in": 0.9,
+      "reason": "Your chest measures 38 in. Size XS measures 38.9 in around the chest, which is 0.9 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "M",
+      "score": 83,
+      "confidence": 86,
+      "fit": "Slim Fit",
+      "ease_in": 0.5,
+      "reason": "Your chest measures 38 in. Size M measures 38.5 in around the chest, which is 0.5 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "M",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Slim Fit",
+      "ease_in": 1.8,
+      "reason": "Your chest measures 38 in. Size M measures 39.8 in around the chest, which is 1.8 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "S",
+      "score": 75,
+      "confidence": 81,
+      "fit": "Regular Fit",
+      "ease_in": 1.0,
+      "reason": "Your chest measures 38 in. Size S measures 39 in around the chest, which is 1 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "M",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Slim Fit",
+      "ease_in": 0.9,
+      "reason": "Your chest measures 38 in. Size M measures 38.9 in around the chest, which is 0.9 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     }
+    ]
+   },
+   "regular": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "M",
+      "score": 85,
+      "confidence": 87,
+      "fit": "Regular Fit",
+      "ease_in": 4.2,
+      "reason": "Your chest measures 38 in. Size M measures 42.2 in around the chest, which is 4.2 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "M",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Regular Fit",
+      "ease_in": 3.7,
+      "reason": "Your chest measures 38 in. Size M measures 41.7 in around the chest, which is 3.7 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "M",
+      "score": 85,
+      "confidence": 87,
+      "fit": "Regular Fit",
+      "ease_in": 4.2,
+      "reason": "Your chest measures 38 in. Size M measures 42.2 in around the chest, which is 4.2 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "M",
+      "score": 89,
+      "confidence": 88,
+      "fit": "Athletic Fit",
+      "ease_in": 5.7,
+      "reason": "Your chest measures 38 in. Size M measures 43.7 in around the chest, which is 5.7 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "L",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Regular Fit",
+      "ease_in": 4.8,
+      "reason": "Your chest measures 38 in. Size L measures 42.8 in around the chest, which is 4.8 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "M",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Regular Fit",
+      "ease_in": 3.7,
+      "reason": "Your chest measures 38 in. Size M measures 41.7 in around the chest, which is 3.7 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "M",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Regular Fit",
+      "ease_in": 3.3,
+      "reason": "Your chest measures 38 in. Size M measures 41.3 in around the chest, which is 3.3 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "L",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Regular Fit",
+      "ease_in": 5.2,
+      "reason": "Your chest measures 38 in. Size L measures 43.2 in around the chest, which is 5.2 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     }
+    ]
+   },
+   "relaxed": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "L",
+      "score": 86,
+      "confidence": 88,
+      "fit": "Straight Fit",
+      "ease_in": 6.9,
+      "reason": "Your chest measures 38 in. Size L measures 44.9 in around the chest, which is 6.9 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "M",
+      "score": 86,
+      "confidence": 88,
+      "fit": "Relaxed Fit",
+      "ease_in": 6.5,
+      "reason": "Your chest measures 38 in. Size M measures 44.5 in around the chest, which is 6.5 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "M",
+      "score": 86,
+      "confidence": 88,
+      "fit": "Relaxed Fit",
+      "ease_in": 6.9,
+      "reason": "Your chest measures 38 in. Size M measures 44.9 in around the chest, which is 6.9 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "L",
+      "score": 90,
+      "confidence": 88,
+      "fit": "Athletic Fit",
+      "ease_in": 8.1,
+      "reason": "Your chest measures 38 in. Size L measures 46.1 in around the chest, which is 8.1 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "XL",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Regular Fit",
+      "ease_in": 7.1,
+      "reason": "Your chest measures 38 in. Size XL measures 45.1 in around the chest, which is 7.1 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "L",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Regular Fit",
+      "ease_in": 6.1,
+      "reason": "Your chest measures 38 in. Size L measures 44.1 in around the chest, which is 6.1 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "L",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Regular Fit",
+      "ease_in": 5.7,
+      "reason": "Your chest measures 38 in. Size L measures 43.7 in around the chest, which is 5.7 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "L",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Regular Fit",
+      "ease_in": 5.2,
+      "reason": "Your chest measures 38 in. Size L measures 43.2 in around the chest, which is 5.2 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     }
+    ]
+   },
+   "oversized": {
+    "best_brand": "Uniqlo",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "XL",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Straight Fit",
+      "ease_in": 9.3,
+      "reason": "Your chest measures 38 in. Size XL measures 47.3 in around the chest, which is 9.3 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "L",
+      "score": 85,
+      "confidence": 87,
+      "fit": "Relaxed Fit",
+      "ease_in": 8.9,
+      "reason": "Your chest measures 38 in. Size L measures 46.9 in around the chest, which is 8.9 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "L",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Relaxed Fit",
+      "ease_in": 9.3,
+      "reason": "Your chest measures 38 in. Size L measures 47.3 in around the chest, which is 9.3 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "XL",
+      "score": 87,
+      "confidence": 88,
+      "fit": "Athletic Fit",
+      "ease_in": 10.6,
+      "reason": "Your chest measures 38 in. Size XL measures 48.6 in around the chest, which is 10.6 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "XXL",
+      "score": 83,
+      "confidence": 86,
+      "fit": "Regular Fit",
+      "ease_in": 9.4,
+      "reason": "Your chest measures 38 in. Size XXL measures 47.4 in around the chest, which is 9.4 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "XL",
+      "score": 82,
+      "confidence": 85,
+      "fit": "Regular Fit",
+      "ease_in": 8.5,
+      "reason": "Your chest measures 38 in. Size XL measures 46.5 in around the chest, which is 8.5 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "M",
+      "score": 89,
+      "confidence": 88,
+      "fit": "Oversized Fit",
+      "ease_in": 9.2,
+      "reason": "Your chest measures 38 in. Size M measures 47.2 in around the chest, which is 9.2 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "XL",
+      "score": 82,
+      "confidence": 85,
+      "fit": "Regular Fit",
+      "ease_in": 7.5,
+      "reason": "Your chest measures 38 in. Size XL measures 45.5 in around the chest, which is 7.5 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     }
+    ]
+   },
+   "boxy": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "L",
+      "score": 80,
+      "confidence": 84,
+      "fit": "Straight Fit",
+      "ease_in": 6.9,
+      "reason": "Your chest measures 38 in. Size L measures 44.9 in around the chest, which is 6.9 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "M",
+      "score": 79,
+      "confidence": 84,
+      "fit": "Relaxed Fit",
+      "ease_in": 6.5,
+      "reason": "Your chest measures 38 in. Size M measures 44.5 in around the chest, which is 6.5 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "M",
+      "score": 79,
+      "confidence": 84,
+      "fit": "Relaxed Fit",
+      "ease_in": 6.9,
+      "reason": "Your chest measures 38 in. Size M measures 44.9 in around the chest, which is 6.9 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "L",
+      "score": 85,
+      "confidence": 87,
+      "fit": "Athletic Fit",
+      "ease_in": 8.1,
+      "reason": "Your chest measures 38 in. Size L measures 46.1 in around the chest, which is 8.1 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "XL",
+      "score": 78,
+      "confidence": 83,
+      "fit": "Regular Fit",
+      "ease_in": 7.1,
+      "reason": "Your chest measures 38 in. Size XL measures 45.1 in around the chest, which is 7.1 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "L",
+      "score": 78,
+      "confidence": 83,
+      "fit": "Regular Fit",
+      "ease_in": 6.1,
+      "reason": "Your chest measures 38 in. Size L measures 44.1 in around the chest, which is 6.1 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "S",
+      "score": 82,
+      "confidence": 85,
+      "fit": "Oversized Fit",
+      "ease_in": 6.9,
+      "reason": "Your chest measures 38 in. Size S measures 44.9 in around the chest, which is 6.9 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "XL",
+      "score": 76,
+      "confidence": 82,
+      "fit": "Regular Fit",
+      "ease_in": 7.5,
+      "reason": "Your chest measures 38 in. Size XL measures 45.5 in around the chest, which is 7.5 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     }
+    ]
+   },
+   "athletic": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "M",
+      "score": 80,
+      "confidence": 84,
+      "fit": "Regular Fit",
+      "ease_in": 4.2,
+      "reason": "Your chest measures 38 in. Size M measures 42.2 in around the chest, which is 4.2 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "M",
+      "score": 79,
+      "confidence": 83,
+      "fit": "Regular Fit",
+      "ease_in": 3.7,
+      "reason": "Your chest measures 38 in. Size M measures 41.7 in around the chest, which is 3.7 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "M",
+      "score": 80,
+      "confidence": 84,
+      "fit": "Regular Fit",
+      "ease_in": 4.2,
+      "reason": "Your chest measures 38 in. Size M measures 42.2 in around the chest, which is 4.2 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "S",
+      "score": 87,
+      "confidence": 88,
+      "fit": "Athletic Fit",
+      "ease_in": 3.3,
+      "reason": "Your chest measures 38 in. Size S measures 41.3 in around the chest, which is 3.3 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "L",
+      "score": 79,
+      "confidence": 83,
+      "fit": "Regular Fit",
+      "ease_in": 4.8,
+      "reason": "Your chest measures 38 in. Size L measures 42.8 in around the chest, which is 4.8 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "L",
+      "score": 80,
+      "confidence": 84,
+      "fit": "Slim Fit",
+      "ease_in": 4.1,
+      "reason": "Your chest measures 38 in. Size L measures 42.1 in around the chest, which is 4.1 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "M",
+      "score": 78,
+      "confidence": 83,
+      "fit": "Regular Fit",
+      "ease_in": 3.3,
+      "reason": "Your chest measures 38 in. Size M measures 41.3 in around the chest, which is 3.3 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "L",
+      "score": 78,
+      "confidence": 83,
+      "fit": "Slim Fit",
+      "ease_in": 3.3,
+      "reason": "Your chest measures 38 in. Size L measures 41.3 in around the chest, which is 3.3 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     }
+    ]
+   },
+   "skinny": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "S",
+      "score": 73,
+      "confidence": 80,
+      "fit": "Regular Fit",
+      "ease_in": 1.8,
+      "reason": "Your chest measures 38 in. Size S measures 39.8 in around the chest, which is 1.8 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "S",
+      "score": 75,
+      "confidence": 81,
+      "fit": "Regular Fit",
+      "ease_in": 1.4,
+      "reason": "Your chest measures 38 in. Size S measures 39.4 in around the chest, which is 1.4 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "S",
+      "score": 74,
+      "confidence": 80,
+      "fit": "Regular Fit",
+      "ease_in": 1.8,
+      "reason": "Your chest measures 38 in. Size S measures 39.8 in around the chest, which is 1.8 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "XS",
+      "score": 88,
+      "confidence": 88,
+      "fit": "Athletic Fit",
+      "ease_in": 0.9,
+      "reason": "Your chest measures 38 in. Size XS measures 38.9 in around the chest, which is 0.9 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "M",
+      "score": 79,
+      "confidence": 84,
+      "fit": "Slim Fit",
+      "ease_in": 0.5,
+      "reason": "Your chest measures 38 in. Size M measures 38.5 in around the chest, which is 0.5 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "M",
+      "score": 78,
+      "confidence": 83,
+      "fit": "Slim Fit",
+      "ease_in": 1.8,
+      "reason": "Your chest measures 38 in. Size M measures 39.8 in around the chest, which is 1.8 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "S",
+      "score": 75,
+      "confidence": 81,
+      "fit": "Regular Fit",
+      "ease_in": 1.0,
+      "reason": "Your chest measures 38 in. Size S measures 39 in around the chest, which is 1 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "M",
+      "score": 80,
+      "confidence": 84,
+      "fit": "Slim Fit",
+      "ease_in": 0.9,
+      "reason": "Your chest measures 38 in. Size M measures 38.9 in around the chest, which is 0.9 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     }
+    ]
+   },
+   "straight": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "M",
+      "score": 86,
+      "confidence": 88,
+      "fit": "Straight Fit",
+      "ease_in": 4.6,
+      "reason": "Your chest measures 38 in. Size M measures 42.6 in around the chest, which is 4.6 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "M",
+      "score": 79,
+      "confidence": 84,
+      "fit": "Regular Fit",
+      "ease_in": 3.7,
+      "reason": "Your chest measures 38 in. Size M measures 41.7 in around the chest, which is 3.7 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "M",
+      "score": 80,
+      "confidence": 84,
+      "fit": "Regular Fit",
+      "ease_in": 4.2,
+      "reason": "Your chest measures 38 in. Size M measures 42.2 in around the chest, which is 4.2 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "M",
+      "score": 89,
+      "confidence": 88,
+      "fit": "Athletic Fit",
+      "ease_in": 5.7,
+      "reason": "Your chest measures 38 in. Size M measures 43.7 in around the chest, which is 5.7 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "L",
+      "score": 81,
+      "confidence": 85,
+      "fit": "Regular Fit",
+      "ease_in": 4.8,
+      "reason": "Your chest measures 38 in. Size L measures 42.8 in around the chest, which is 4.8 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "L",
+      "score": 79,
+      "confidence": 84,
+      "fit": "Regular Fit",
+      "ease_in": 6.1,
+      "reason": "Your chest measures 38 in. Size L measures 44.1 in around the chest, which is 6.1 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "L",
+      "score": 80,
+      "confidence": 84,
+      "fit": "Regular Fit",
+      "ease_in": 5.7,
+      "reason": "Your chest measures 38 in. Size L measures 43.7 in around the chest, which is 5.7 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "L",
+      "score": 81,
+      "confidence": 85,
+      "fit": "Regular Fit",
+      "ease_in": 5.2,
+      "reason": "Your chest measures 38 in. Size L measures 43.2 in around the chest, which is 5.2 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     }
+    ]
+   }
+  },
+  "broad": {
+   "slim": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "M",
+      "score": 77,
+      "confidence": 83,
+      "fit": "Straight Fit",
+      "ease_in": 1.6,
+      "reason": "Your chest measures 41 in. Size M measures 42.6 in around the chest, which is 1.6 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "M",
+      "score": 76,
+      "confidence": 82,
+      "fit": "Regular Fit",
+      "ease_in": 0.7,
+      "reason": "Your chest measures 41 in. Size M measures 41.7 in around the chest, which is 0.7 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "M",
+      "score": 76,
+      "confidence": 82,
+      "fit": "Regular Fit",
+      "ease_in": 1.2,
+      "reason": "Your chest measures 41 in. Size M measures 42.2 in around the chest, which is 1.2 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "M",
+      "score": 93,
+      "confidence": 88,
+      "fit": "Athletic Fit",
+      "ease_in": 2.8,
+      "reason": "Your chest measures 41 in. Size M measures 43.7 in around the chest, which is 2.8 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "XL",
+      "score": 82,
+      "confidence": 86,
+      "fit": "Slim Fit",
+      "ease_in": 2.1,
+      "reason": "Your chest measures 41 in. Size XL measures 43.1 in around the chest, which is 2.1 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "L",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Slim Fit",
+      "ease_in": 1.1,
+      "reason": "Your chest measures 41 in. Size L measures 42.1 in around the chest, which is 1.1 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "L",
+      "score": 76,
+      "confidence": 82,
+      "fit": "Regular Fit",
+      "ease_in": 2.7,
+      "reason": "Your chest measures 41 in. Size L measures 43.7 in around the chest, which is 2.7 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "L",
+      "score": 82,
+      "confidence": 86,
+      "fit": "Slim Fit",
+      "ease_in": 0.3,
+      "reason": "Your chest measures 41 in. Size L measures 41.3 in around the chest, which is 0.3 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     }
+    ]
+   },
+   "regular": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "L",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Regular Fit",
+      "ease_in": 3.5,
+      "reason": "Your chest measures 41 in. Size L measures 44.5 in around the chest, which is 3.5 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "L",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Regular Fit",
+      "ease_in": 3.1,
+      "reason": "Your chest measures 41 in. Size L measures 44.1 in around the chest, which is 3.1 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "L",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Regular Fit",
+      "ease_in": 3.5,
+      "reason": "Your chest measures 41 in. Size L measures 44.5 in around the chest, which is 3.5 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "L",
+      "score": 93,
+      "confidence": 88,
+      "fit": "Athletic Fit",
+      "ease_in": 5.2,
+      "reason": "Your chest measures 41 in. Size L measures 46.1 in around the chest, which is 5.2 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "XL",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Regular Fit",
+      "ease_in": 4.1,
+      "reason": "Your chest measures 41 in. Size XL measures 45.1 in around the chest, which is 4.1 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "L",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Regular Fit",
+      "ease_in": 3.1,
+      "reason": "Your chest measures 41 in. Size L measures 44.1 in around the chest, which is 3.1 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "XL",
+      "score": 84,
+      "confidence": 86,
+      "fit": "Regular Fit",
+      "ease_in": 5.0,
+      "reason": "Your chest measures 41 in. Size XL measures 46 in around the chest, which is 5 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "XL",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Regular Fit",
+      "ease_in": 4.5,
+      "reason": "Your chest measures 41 in. Size XL measures 45.5 in around the chest, which is 4.5 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     }
+    ]
+   },
+   "relaxed": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "XL",
+      "score": 86,
+      "confidence": 88,
+      "fit": "Straight Fit",
+      "ease_in": 6.3,
+      "reason": "Your chest measures 41 in. Size XL measures 47.3 in around the chest, which is 6.3 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "L",
+      "score": 86,
+      "confidence": 88,
+      "fit": "Relaxed Fit",
+      "ease_in": 5.9,
+      "reason": "Your chest measures 41 in. Size L measures 46.9 in around the chest, which is 5.9 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "L",
+      "score": 87,
+      "confidence": 88,
+      "fit": "Relaxed Fit",
+      "ease_in": 6.3,
+      "reason": "Your chest measures 41 in. Size L measures 47.3 in around the chest, which is 6.3 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "XL",
+      "score": 90,
+      "confidence": 88,
+      "fit": "Athletic Fit",
+      "ease_in": 7.6,
+      "reason": "Your chest measures 41 in. Size XL measures 48.6 in around the chest, which is 7.6 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "XXL",
+      "score": 85,
+      "confidence": 87,
+      "fit": "Regular Fit",
+      "ease_in": 6.4,
+      "reason": "Your chest measures 41 in. Size XXL measures 47.4 in around the chest, which is 6.4 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "XL",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Regular Fit",
+      "ease_in": 5.5,
+      "reason": "Your chest measures 41 in. Size XL measures 46.5 in around the chest, which is 5.5 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "M",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Oversized Fit",
+      "ease_in": 6.2,
+      "reason": "Your chest measures 41 in. Size M measures 47.2 in around the chest, which is 6.2 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "XXL",
+      "score": 84,
+      "confidence": 86,
+      "fit": "Regular Fit",
+      "ease_in": 6.9,
+      "reason": "Your chest measures 41 in. Size XXL measures 47.8 in around the chest, which is 6.9 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     }
+    ]
+   },
+   "oversized": {
+    "best_brand": "Uniqlo",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "XXL",
+      "score": 84,
+      "confidence": 86,
+      "fit": "Straight Fit",
+      "ease_in": 8.7,
+      "reason": "Your chest measures 41 in. Size XXL measures 49.7 in around the chest, which is 8.7 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "XL",
+      "score": 84,
+      "confidence": 86,
+      "fit": "Relaxed Fit",
+      "ease_in": 8.2,
+      "reason": "Your chest measures 41 in. Size XL measures 49.2 in around the chest, which is 8.2 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "XL",
+      "score": 84,
+      "confidence": 87,
+      "fit": "Relaxed Fit",
+      "ease_in": 8.7,
+      "reason": "Your chest measures 41 in. Size XL measures 49.7 in around the chest, which is 8.7 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "XXL",
+      "score": 85,
+      "confidence": 88,
+      "fit": "Athletic Fit",
+      "ease_in": 10.0,
+      "reason": "Your chest measures 41 in. Size XXL measures 51 in around the chest, which is 10 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "XXL",
+      "score": 77,
+      "confidence": 82,
+      "fit": "Regular Fit",
+      "ease_in": 6.4,
+      "reason": "Your chest measures 41 in. Size XXL measures 47.4 in around the chest, which is 6.4 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "XXL",
+      "score": 82,
+      "confidence": 85,
+      "fit": "Regular Fit",
+      "ease_in": 7.8,
+      "reason": "Your chest measures 41 in. Size XXL measures 48.8 in around the chest, which is 7.8 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "L",
+      "score": 88,
+      "confidence": 88,
+      "fit": "Oversized Fit",
+      "ease_in": 8.6,
+      "reason": "Your chest measures 41 in. Size L measures 49.6 in around the chest, which is 8.6 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "XXL",
+      "score": 78,
+      "confidence": 83,
+      "fit": "Regular Fit",
+      "ease_in": 6.9,
+      "reason": "Your chest measures 41 in. Size XXL measures 47.8 in around the chest, which is 6.9 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     }
+    ]
+   },
+   "boxy": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "XL",
+      "score": 79,
+      "confidence": 83,
+      "fit": "Straight Fit",
+      "ease_in": 6.3,
+      "reason": "Your chest measures 41 in. Size XL measures 47.3 in around the chest, which is 6.3 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "L",
+      "score": 79,
+      "confidence": 83,
+      "fit": "Relaxed Fit",
+      "ease_in": 5.9,
+      "reason": "Your chest measures 41 in. Size L measures 46.9 in around the chest, which is 5.9 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "L",
+      "score": 79,
+      "confidence": 83,
+      "fit": "Relaxed Fit",
+      "ease_in": 6.3,
+      "reason": "Your chest measures 41 in. Size L measures 47.3 in around the chest, which is 6.3 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "XL",
+      "score": 83,
+      "confidence": 86,
+      "fit": "Athletic Fit",
+      "ease_in": 7.6,
+      "reason": "Your chest measures 41 in. Size XL measures 48.6 in around the chest, which is 7.6 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "XXL",
+      "score": 76,
+      "confidence": 82,
+      "fit": "Regular Fit",
+      "ease_in": 6.4,
+      "reason": "Your chest measures 41 in. Size XXL measures 47.4 in around the chest, which is 6.4 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "XL",
+      "score": 77,
+      "confidence": 82,
+      "fit": "Regular Fit",
+      "ease_in": 5.5,
+      "reason": "Your chest measures 41 in. Size XL measures 46.5 in around the chest, which is 5.5 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "M",
+      "score": 81,
+      "confidence": 85,
+      "fit": "Oversized Fit",
+      "ease_in": 6.2,
+      "reason": "Your chest measures 41 in. Size M measures 47.2 in around the chest, which is 6.2 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "XXL",
+      "score": 75,
+      "confidence": 81,
+      "fit": "Regular Fit",
+      "ease_in": 6.9,
+      "reason": "Your chest measures 41 in. Size XXL measures 47.8 in around the chest, which is 6.9 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     }
+    ]
+   },
+   "athletic": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "L",
+      "score": 78,
+      "confidence": 83,
+      "fit": "Regular Fit",
+      "ease_in": 3.5,
+      "reason": "Your chest measures 41 in. Size L measures 44.5 in around the chest, which is 3.5 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "L",
+      "score": 77,
+      "confidence": 82,
+      "fit": "Regular Fit",
+      "ease_in": 3.1,
+      "reason": "Your chest measures 41 in. Size L measures 44.1 in around the chest, which is 3.1 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "L",
+      "score": 78,
+      "confidence": 83,
+      "fit": "Regular Fit",
+      "ease_in": 3.5,
+      "reason": "Your chest measures 41 in. Size L measures 44.5 in around the chest, which is 3.5 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "M",
+      "score": 87,
+      "confidence": 88,
+      "fit": "Athletic Fit",
+      "ease_in": 2.8,
+      "reason": "Your chest measures 41 in. Size M measures 43.7 in around the chest, which is 2.8 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "XL",
+      "score": 79,
+      "confidence": 84,
+      "fit": "Regular Fit",
+      "ease_in": 4.1,
+      "reason": "Your chest measures 41 in. Size XL measures 45.1 in around the chest, which is 4.1 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "XL",
+      "score": 79,
+      "confidence": 83,
+      "fit": "Slim Fit",
+      "ease_in": 3.5,
+      "reason": "Your chest measures 41 in. Size XL measures 44.5 in around the chest, which is 3.5 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "XL",
+      "score": 77,
+      "confidence": 83,
+      "fit": "Regular Fit",
+      "ease_in": 5.0,
+      "reason": "Your chest measures 41 in. Size XL measures 46 in around the chest, which is 5 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "XL",
+      "score": 79,
+      "confidence": 84,
+      "fit": "Regular Fit",
+      "ease_in": 4.5,
+      "reason": "Your chest measures 41 in. Size XL measures 45.5 in around the chest, which is 4.5 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     }
+    ]
+   },
+   "skinny": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "M",
+      "score": 76,
+      "confidence": 82,
+      "fit": "Regular Fit",
+      "ease_in": 1.2,
+      "reason": "Your chest measures 41 in. Size M measures 42.2 in around the chest, which is 1.2 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "M",
+      "score": 74,
+      "confidence": 81,
+      "fit": "Regular Fit",
+      "ease_in": 0.7,
+      "reason": "Your chest measures 41 in. Size M measures 41.7 in around the chest, which is 0.7 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "M",
+      "score": 76,
+      "confidence": 82,
+      "fit": "Regular Fit",
+      "ease_in": 1.2,
+      "reason": "Your chest measures 41 in. Size M measures 42.2 in around the chest, which is 1.2 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "S",
+      "score": 87,
+      "confidence": 88,
+      "fit": "Athletic Fit",
+      "ease_in": 0.4,
+      "reason": "Your chest measures 41 in. Size S measures 41.3 in around the chest, which is 0.4 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "L",
+      "score": 78,
+      "confidence": 83,
+      "fit": "Slim Fit",
+      "ease_in": -0.2,
+      "reason": "Your chest measures 41 in. Size L measures 40.8 in around the chest, which is -0.2 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "L",
+      "score": 81,
+      "confidence": 85,
+      "fit": "Slim Fit",
+      "ease_in": 1.1,
+      "reason": "Your chest measures 41 in. Size L measures 42.1 in around the chest, which is 1.1 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "M",
+      "score": 73,
+      "confidence": 80,
+      "fit": "Regular Fit",
+      "ease_in": 0.3,
+      "reason": "Your chest measures 41 in. Size M measures 41.3 in around the chest, which is 0.3 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "L",
+      "score": 79,
+      "confidence": 84,
+      "fit": "Slim Fit",
+      "ease_in": 0.3,
+      "reason": "Your chest measures 41 in. Size L measures 41.3 in around the chest, which is 0.3 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     }
+    ]
+   },
+   "straight": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "L",
+      "score": 86,
+      "confidence": 88,
+      "fit": "Straight Fit",
+      "ease_in": 3.9,
+      "reason": "Your chest measures 41 in. Size L measures 44.9 in around the chest, which is 3.9 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "XL",
+      "score": 81,
+      "confidence": 85,
+      "fit": "Regular Fit",
+      "ease_in": 5.5,
+      "reason": "Your chest measures 41 in. Size XL measures 46.5 in around the chest, which is 5.5 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "L",
+      "score": 80,
+      "confidence": 84,
+      "fit": "Regular Fit",
+      "ease_in": 3.5,
+      "reason": "Your chest measures 41 in. Size L measures 44.5 in around the chest, which is 3.5 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "L",
+      "score": 90,
+      "confidence": 88,
+      "fit": "Athletic Fit",
+      "ease_in": 5.2,
+      "reason": "Your chest measures 41 in. Size L measures 46.1 in around the chest, which is 5.2 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "XL",
+      "score": 81,
+      "confidence": 85,
+      "fit": "Regular Fit",
+      "ease_in": 4.1,
+      "reason": "Your chest measures 41 in. Size XL measures 45.1 in around the chest, which is 4.1 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "XL",
+      "score": 81,
+      "confidence": 85,
+      "fit": "Regular Fit",
+      "ease_in": 5.5,
+      "reason": "Your chest measures 41 in. Size XL measures 46.5 in around the chest, which is 5.5 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "XL",
+      "score": 81,
+      "confidence": 85,
+      "fit": "Regular Fit",
+      "ease_in": 5.0,
+      "reason": "Your chest measures 41 in. Size XL measures 46 in around the chest, which is 5 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "XL",
+      "score": 81,
+      "confidence": 85,
+      "fit": "Regular Fit",
+      "ease_in": 4.5,
+      "reason": "Your chest measures 41 in. Size XL measures 45.5 in around the chest, which is 4.5 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     }
+    ]
+   }
+  },
+  "xl": {
+   "slim": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "L",
+      "score": 76,
+      "confidence": 82,
+      "fit": "Straight Fit",
+      "ease_in": 0.9,
+      "reason": "Your chest measures 44 in. Size L measures 44.9 in around the chest, which is 0.9 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "XL",
+      "score": 77,
+      "confidence": 82,
+      "fit": "Regular Fit",
+      "ease_in": 2.4,
+      "reason": "Your chest measures 44 in. Size XL measures 46.5 in around the chest, which is 2.4 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "L",
+      "score": 75,
+      "confidence": 81,
+      "fit": "Regular Fit",
+      "ease_in": 0.5,
+      "reason": "Your chest measures 44 in. Size L measures 44.5 in around the chest, which is 0.5 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "L",
+      "score": 92,
+      "confidence": 88,
+      "fit": "Athletic Fit",
+      "ease_in": 2.1,
+      "reason": "Your chest measures 44 in. Size L measures 46.1 in around the chest, which is 2.1 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "XXL",
+      "score": 82,
+      "confidence": 85,
+      "fit": "Slim Fit",
+      "ease_in": 1.4,
+      "reason": "Your chest measures 44 in. Size XXL measures 45.4 in around the chest, which is 1.4 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "XL",
+      "score": 82,
+      "confidence": 85,
+      "fit": "Slim Fit",
+      "ease_in": 0.5,
+      "reason": "Your chest measures 44 in. Size XL measures 44.5 in around the chest, which is 0.5 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "XL",
+      "score": 76,
+      "confidence": 82,
+      "fit": "Regular Fit",
+      "ease_in": 2.0,
+      "reason": "Your chest measures 44 in. Size XL measures 46 in around the chest, which is 2 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "XXL",
+      "score": 81,
+      "confidence": 85,
+      "fit": "Slim Fit",
+      "ease_in": 1.9,
+      "reason": "Your chest measures 44 in. Size XXL measures 45.9 in around the chest, which is 1.9 in of ease — inside the 1.2 in–3.9 in range used for Slim Fit.",
+      "available": true
+     }
+    ]
+   },
+   "regular": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "XL",
+      "score": 83,
+      "confidence": 86,
+      "fit": "Regular Fit",
+      "ease_in": 2.9,
+      "reason": "Your chest measures 44 in. Size XL measures 46.9 in around the chest, which is 2.9 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "XXL",
+      "score": 83,
+      "confidence": 86,
+      "fit": "Regular Fit",
+      "ease_in": 4.8,
+      "reason": "Your chest measures 44 in. Size XXL measures 48.8 in around the chest, which is 4.8 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "XL",
+      "score": 83,
+      "confidence": 86,
+      "fit": "Regular Fit",
+      "ease_in": 2.9,
+      "reason": "Your chest measures 44 in. Size XL measures 46.9 in around the chest, which is 2.9 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "XL",
+      "score": 91,
+      "confidence": 88,
+      "fit": "Athletic Fit",
+      "ease_in": 4.6,
+      "reason": "Your chest measures 44 in. Size XL measures 48.6 in around the chest, which is 4.6 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "XXL",
+      "score": 83,
+      "confidence": 86,
+      "fit": "Regular Fit",
+      "ease_in": 3.3,
+      "reason": "Your chest measures 44 in. Size XXL measures 47.4 in around the chest, which is 3.3 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "XXL",
+      "score": 84,
+      "confidence": 86,
+      "fit": "Regular Fit",
+      "ease_in": 4.8,
+      "reason": "Your chest measures 44 in. Size XXL measures 48.8 in around the chest, which is 4.8 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "XXL",
+      "score": 83,
+      "confidence": 86,
+      "fit": "Regular Fit",
+      "ease_in": 4.3,
+      "reason": "Your chest measures 44 in. Size XXL measures 48.3 in around the chest, which is 4.3 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "XXL",
+      "score": 83,
+      "confidence": 86,
+      "fit": "Regular Fit",
+      "ease_in": 3.8,
+      "reason": "Your chest measures 44 in. Size XXL measures 47.8 in around the chest, which is 3.8 in of ease — inside the 3.5 in–7.1 in range used for Regular Fit.",
+      "available": true
+     }
+    ]
+   },
+   "relaxed": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "XXL",
+      "score": 85,
+      "confidence": 87,
+      "fit": "Straight Fit",
+      "ease_in": 5.7,
+      "reason": "Your chest measures 44 in. Size XXL measures 49.7 in around the chest, which is 5.7 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "XXL",
+      "score": 85,
+      "confidence": 87,
+      "fit": "Relaxed Fit",
+      "ease_in": 7.6,
+      "reason": "Your chest measures 44 in. Size XXL measures 51.6 in around the chest, which is 7.6 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "XL",
+      "score": 85,
+      "confidence": 88,
+      "fit": "Relaxed Fit",
+      "ease_in": 5.7,
+      "reason": "Your chest measures 44 in. Size XL measures 49.7 in around the chest, which is 5.7 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "XXL",
+      "score": 88,
+      "confidence": 88,
+      "fit": "Athletic Fit",
+      "ease_in": 7.0,
+      "reason": "Your chest measures 44 in. Size XXL measures 51 in around the chest, which is 7 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "XXL",
+      "score": 74,
+      "confidence": 81,
+      "fit": "Regular Fit",
+      "ease_in": 3.3,
+      "reason": "Your chest measures 44 in. Size XXL measures 47.4 in around the chest, which is 3.3 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "XXL",
+      "score": 82,
+      "confidence": 86,
+      "fit": "Regular Fit",
+      "ease_in": 4.8,
+      "reason": "Your chest measures 44 in. Size XXL measures 48.8 in around the chest, which is 4.8 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "L",
+      "score": 83,
+      "confidence": 86,
+      "fit": "Oversized Fit",
+      "ease_in": 5.6,
+      "reason": "Your chest measures 44 in. Size L measures 49.6 in around the chest, which is 5.6 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "XXL",
+      "score": 77,
+      "confidence": 82,
+      "fit": "Regular Fit",
+      "ease_in": 3.8,
+      "reason": "Your chest measures 44 in. Size XXL measures 47.8 in around the chest, which is 3.8 in of ease — inside the 5.9 in–10.2 in range used for Relaxed Fit.",
+      "available": true
+     }
+    ]
+   },
+   "oversized": {
+    "best_brand": "Uniqlo",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "XXL",
+      "score": 72,
+      "confidence": 79,
+      "fit": "Straight Fit",
+      "ease_in": 5.7,
+      "reason": "Your chest measures 44 in. Size XXL measures 49.7 in around the chest, which is 5.7 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "XXL",
+      "score": 81,
+      "confidence": 85,
+      "fit": "Relaxed Fit",
+      "ease_in": 7.6,
+      "reason": "Your chest measures 44 in. Size XXL measures 51.6 in around the chest, which is 7.6 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "XXL",
+      "score": 82,
+      "confidence": 86,
+      "fit": "Relaxed Fit",
+      "ease_in": 8.0,
+      "reason": "Your chest measures 44 in. Size XXL measures 52 in around the chest, which is 8 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "XXL",
+      "score": 77,
+      "confidence": 82,
+      "fit": "Athletic Fit",
+      "ease_in": 7.0,
+      "reason": "Your chest measures 44 in. Size XXL measures 51 in around the chest, which is 7 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "XXL",
+      "score": 55,
+      "confidence": 69,
+      "fit": "Regular Fit",
+      "ease_in": 3.3,
+      "reason": "Your chest measures 44 in. Size XXL measures 47.4 in around the chest, which is 3.3 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "XXL",
+      "score": 64,
+      "confidence": 74,
+      "fit": "Regular Fit",
+      "ease_in": 4.8,
+      "reason": "Your chest measures 44 in. Size XXL measures 48.8 in around the chest, which is 4.8 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "XL",
+      "score": 87,
+      "confidence": 88,
+      "fit": "Oversized Fit",
+      "ease_in": 7.9,
+      "reason": "Your chest measures 44 in. Size XL measures 51.9 in around the chest, which is 7.9 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "XXL",
+      "score": 57,
+      "confidence": 70,
+      "fit": "Regular Fit",
+      "ease_in": 3.8,
+      "reason": "Your chest measures 44 in. Size XXL measures 47.8 in around the chest, which is 3.8 in of ease — inside the 8.7 in–14.2 in range used for Oversized Fit.",
+      "available": true
+     }
+    ]
+   },
+   "boxy": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "XXL",
+      "score": 74,
+      "confidence": 81,
+      "fit": "Straight Fit",
+      "ease_in": 5.7,
+      "reason": "Your chest measures 44 in. Size XXL measures 49.7 in around the chest, which is 5.7 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "XL",
+      "score": 73,
+      "confidence": 80,
+      "fit": "Relaxed Fit",
+      "ease_in": 5.2,
+      "reason": "Your chest measures 44 in. Size XL measures 49.2 in around the chest, which is 5.2 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "XL",
+      "score": 75,
+      "confidence": 81,
+      "fit": "Relaxed Fit",
+      "ease_in": 5.7,
+      "reason": "Your chest measures 44 in. Size XL measures 49.7 in around the chest, which is 5.7 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "XXL",
+      "score": 78,
+      "confidence": 83,
+      "fit": "Athletic Fit",
+      "ease_in": 7.0,
+      "reason": "Your chest measures 44 in. Size XXL measures 51 in around the chest, which is 7 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "XXL",
+      "score": 60,
+      "confidence": 72,
+      "fit": "Regular Fit",
+      "ease_in": 3.3,
+      "reason": "Your chest measures 44 in. Size XXL measures 47.4 in around the chest, which is 3.3 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "XXL",
+      "score": 71,
+      "confidence": 78,
+      "fit": "Regular Fit",
+      "ease_in": 4.8,
+      "reason": "Your chest measures 44 in. Size XXL measures 48.8 in around the chest, which is 4.8 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "L",
+      "score": 76,
+      "confidence": 82,
+      "fit": "Oversized Fit",
+      "ease_in": 5.6,
+      "reason": "Your chest measures 44 in. Size L measures 49.6 in around the chest, which is 5.6 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "XXL",
+      "score": 62,
+      "confidence": 73,
+      "fit": "Regular Fit",
+      "ease_in": 3.8,
+      "reason": "Your chest measures 44 in. Size XXL measures 47.8 in around the chest, which is 3.8 in of ease — inside the 6.7 in–11 in range used for Boxy Fit.",
+      "available": true
+     }
+    ]
+   },
+   "athletic": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "XXL",
+      "score": 76,
+      "confidence": 81,
+      "fit": "Regular Fit",
+      "ease_in": 5.3,
+      "reason": "Your chest measures 44 in. Size XXL measures 49.3 in around the chest, which is 5.3 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "XXL",
+      "score": 77,
+      "confidence": 82,
+      "fit": "Regular Fit",
+      "ease_in": 4.8,
+      "reason": "Your chest measures 44 in. Size XXL measures 48.8 in around the chest, which is 4.8 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "XXL",
+      "score": 76,
+      "confidence": 81,
+      "fit": "Regular Fit",
+      "ease_in": 5.3,
+      "reason": "Your chest measures 44 in. Size XXL measures 49.3 in around the chest, which is 5.3 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "L",
+      "score": 87,
+      "confidence": 88,
+      "fit": "Athletic Fit",
+      "ease_in": 2.1,
+      "reason": "Your chest measures 44 in. Size L measures 46.1 in around the chest, which is 2.1 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "XXL",
+      "score": 77,
+      "confidence": 82,
+      "fit": "Regular Fit",
+      "ease_in": 3.3,
+      "reason": "Your chest measures 44 in. Size XXL measures 47.4 in around the chest, which is 3.3 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "XXL",
+      "score": 78,
+      "confidence": 83,
+      "fit": "Regular Fit",
+      "ease_in": 4.8,
+      "reason": "Your chest measures 44 in. Size XXL measures 48.8 in around the chest, which is 4.8 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "XXL",
+      "score": 78,
+      "confidence": 83,
+      "fit": "Regular Fit",
+      "ease_in": 4.3,
+      "reason": "Your chest measures 44 in. Size XXL measures 48.3 in around the chest, which is 4.3 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "XXL",
+      "score": 77,
+      "confidence": 82,
+      "fit": "Regular Fit",
+      "ease_in": 3.8,
+      "reason": "Your chest measures 44 in. Size XXL measures 47.8 in around the chest, which is 3.8 in of ease — inside the 2.8 in–6.3 in range used for Athletic Fit.",
+      "available": true
+     }
+    ]
+   },
+   "skinny": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "L",
+      "score": 75,
+      "confidence": 81,
+      "fit": "Straight Fit",
+      "ease_in": 0.9,
+      "reason": "Your chest measures 44 in. Size L measures 44.9 in around the chest, which is 0.9 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "L",
+      "score": 72,
+      "confidence": 79,
+      "fit": "Regular Fit",
+      "ease_in": 0.1,
+      "reason": "Your chest measures 44 in. Size L measures 44.1 in around the chest, which is 0.1 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "M",
+      "score": 73,
+      "confidence": 80,
+      "fit": "Relaxed Fit",
+      "ease_in": 0.9,
+      "reason": "Your chest measures 44 in. Size M measures 44.9 in around the chest, which is 0.9 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "M",
+      "score": 85,
+      "confidence": 87,
+      "fit": "Athletic Fit",
+      "ease_in": -0.3,
+      "reason": "Your chest measures 44 in. Size M measures 43.7 in around the chest, which is -0.3 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "XXL",
+      "score": 76,
+      "confidence": 81,
+      "fit": "Slim Fit",
+      "ease_in": 1.4,
+      "reason": "Your chest measures 44 in. Size XXL measures 45.4 in around the chest, which is 1.4 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "XL",
+      "score": 78,
+      "confidence": 83,
+      "fit": "Slim Fit",
+      "ease_in": 0.5,
+      "reason": "Your chest measures 44 in. Size XL measures 44.5 in around the chest, which is 0.5 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "S",
+      "score": 73,
+      "confidence": 80,
+      "fit": "Oversized Fit",
+      "ease_in": 0.9,
+      "reason": "Your chest measures 44 in. Size S measures 44.9 in around the chest, which is 0.9 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "XL",
+      "score": 76,
+      "confidence": 82,
+      "fit": "Slim Fit",
+      "ease_in": -0.5,
+      "reason": "Your chest measures 44 in. Size XL measures 43.5 in around the chest, which is -0.5 in of ease — inside the 0 in–2.8 in range used for Skinny Fit.",
+      "available": true
+     }
+    ]
+   },
+   "straight": {
+    "best_brand": "Nike",
+    "message": null,
+    "rows": [
+     {
+      "brand": "Adidas",
+      "slug": "adidas",
+      "size": "XL",
+      "score": 85,
+      "confidence": 87,
+      "fit": "Straight Fit",
+      "ease_in": 3.3,
+      "reason": "Your chest measures 44 in. Size XL measures 47.3 in around the chest, which is 3.3 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "H&M",
+      "slug": "hm",
+      "size": "XXL",
+      "score": 80,
+      "confidence": 84,
+      "fit": "Regular Fit",
+      "ease_in": 4.8,
+      "reason": "Your chest measures 44 in. Size XXL measures 48.8 in around the chest, which is 4.8 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "Levi's",
+      "slug": "levis",
+      "size": "XXL",
+      "score": 80,
+      "confidence": 84,
+      "fit": "Regular Fit",
+      "ease_in": 5.3,
+      "reason": "Your chest measures 44 in. Size XXL measures 49.3 in around the chest, which is 5.3 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "Nike",
+      "slug": "nike",
+      "size": "XL",
+      "score": 87,
+      "confidence": 88,
+      "fit": "Athletic Fit",
+      "ease_in": 4.6,
+      "reason": "Your chest measures 44 in. Size XL measures 48.6 in around the chest, which is 4.6 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "Pepe Jeans",
+      "slug": "pepe-jeans",
+      "size": "XXL",
+      "score": 79,
+      "confidence": 84,
+      "fit": "Regular Fit",
+      "ease_in": 3.3,
+      "reason": "Your chest measures 44 in. Size XXL measures 47.4 in around the chest, which is 3.3 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "Roadster",
+      "slug": "roadster",
+      "size": "XXL",
+      "score": 80,
+      "confidence": 84,
+      "fit": "Regular Fit",
+      "ease_in": 4.8,
+      "reason": "Your chest measures 44 in. Size XXL measures 48.8 in around the chest, which is 4.8 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "Uniqlo",
+      "slug": "uniqlo",
+      "size": "XXL",
+      "score": 79,
+      "confidence": 84,
+      "fit": "Regular Fit",
+      "ease_in": 4.3,
+      "reason": "Your chest measures 44 in. Size XXL measures 48.3 in around the chest, which is 4.3 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     },
+     {
+      "brand": "Zara",
+      "slug": "zara",
+      "size": "XXL",
+      "score": 79,
+      "confidence": 83,
+      "fit": "Regular Fit",
+      "ease_in": 3.8,
+      "reason": "Your chest measures 44 in. Size XXL measures 47.8 in around the chest, which is 3.8 in of ease — inside the 3.9 in–7.5 in range used for Straight Fit.",
+      "available": true
+     }
+    ]
+   }
+  }
+ }
+}

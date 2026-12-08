@@ -356,6 +356,9 @@ def _sort_key(candidate: Candidate) -> tuple:
 
 
 def _candidate_payload(candidate: Candidate) -> dict:
+    def garment(key: str) -> float | None:
+        return candidate.measurements.get(key, {}).get("garment_cm")
+
     return {
         "size": candidate.size_label,
         "fit": candidate.fit_type,
@@ -367,6 +370,10 @@ def _candidate_payload(candidate: Candidate) -> dict:
         "estimated_fit_label": fit_label(candidate.estimated_fit),
         "data_quality": candidate.row.data_quality,
         "chart_row_id": candidate.row.id,
+        "garment_chest_cm": garment("chest"),
+        "garment_shoulder_cm": garment("shoulder"),
+        "garment_waist_cm": garment("waist"),
+        "garment_length_cm": garment("length"),
         "chest_ease_cm": candidate.measurements.get("chest", {}).get("difference_cm"),
     }
 
@@ -513,10 +520,16 @@ def recommend(
         best, body, preferred, unit, {"note": best.prior_note}, []
     )
 
-    # Ladder ordered by garment chest (falling back to chart order).
+    # The ladder follows the cut that actually won, so "the size either side"
+    # is a real size step within one fit family rather than a jump to a
+    # different cut that happens to sit next in the chest ordering.
     ladder = sorted(
-        candidates,
-        key=lambda c: (c.row.chest_cm or 0.0, c.row.size_order, c.size_label),
+        (c for c in candidates if c.fit_type == best.fit_type),
+        key=lambda c: (
+            c.row.size_order if c.row.size_order is not None else 999,
+            c.row.chest_cm or 0.0,
+            c.size_label,
+        ),
     )
 
     best_index = next(i for i, c in enumerate(ladder) if c is best)
