@@ -3,13 +3,13 @@
 **Cross-brand clothing size and fit recommendation platform.**
 
 [![CI](https://github.com/Mithun2911/Fitmatch-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/Mithun2911/Fitmatch-AI/actions/workflows/ci.yml)
-[![Showcase site](https://github.com/Mithun2911/Fitmatch-AI/actions/workflows/pages.yml/badge.svg)](https://github.com/Mithun2911/Fitmatch-AI/actions/workflows/pages.yml)
+[![Live showcase](https://img.shields.io/badge/showcase-live%20site-black)](https://fitmatch-ai-49148f.freebuff.site)
 ![License](https://img.shields.io/github/license/Mithun2911/Fitmatch-AI?color=black)
 ![Python](https://img.shields.io/badge/python-3.11%2B-black)
 ![React](https://img.shields.io/badge/react-18-black)
 ![Tests](https://img.shields.io/badge/backend%20tests-36-black)
 
-[**Live showcase**](https://mithun2911.github.io/Fitmatch-AI/) ·
+[**Live showcase**](https://fitmatch-ai-49148f.freebuff.site) ·
 [How the engine decides](docs/recommendation-engine.md) ·
 [API reference](docs/api.md) ·
 [Architecture](docs/architecture.md)
@@ -73,9 +73,14 @@ comparison goes **label → garment measurement → body measurement**.
 
 The [`site/`](site/) folder is a standalone, dependency-free case-study page:
 what the product does, an interactive demo, the architecture and an honest list
-of limitations. It is published to GitHub Pages by
-[`.github/workflows/pages.yml`](.github/workflows/pages.yml) at
-**<https://mithun2911.github.io/Fitmatch-AI/>**.
+of limitations. It is live at
+**<https://fitmatch-ai-49148f.freebuff.site>**.
+
+It is plain HTML/CSS/JS with no build step, so it also deploys as-is to GitHub
+Pages, Netlify or any static host. The hosted copy is served by
+[`site-worker.js`](site-worker.js) using the manifest in
+[`deploy-manifest.json`](deploy-manifest.json), which serves `site/` and falls
+back to `index.html` for pretty paths.
 
 The demo on that page shows real engine output for 4 body shapes × 8 fits ×
 8 brands. A static page cannot call FastAPI, so instead of re-implementing the
@@ -92,6 +97,10 @@ Serve the page locally with any static server, for example
 `python -m http.server 4321 --bind 127.0.0.1` from inside `site/`.
 
 ![Showcase site — interactive demo](docs/screenshots/showcase-demo.png)
+
+> GitHub Pages is not an option while this repository is private — Pages on a
+> private repository needs a paid plan. For a public code link as well, make the
+> repository public and the existing `ci.yml` badge starts reporting too.
 
 ## Screenshots
 

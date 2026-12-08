@@ -42,3 +42,6 @@ Thumbs.db
 
 # --- Logs ---
 *.log
+
+# --- Local deploy manifests (hosting is configured outside the repo) ---
+.deploy/
