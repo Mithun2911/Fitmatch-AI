@@ -1,0 +1,85 @@
+{
+  "dataset": "FitMatch AI illustrative sample catalog",
+  "version": 1,
+  "disclaimer": "These are ILLUSTRATIVE SAMPLE measurements generated from a documented base grid plus per-brand and per-fit offsets. They are NOT official brand size charts and must not be presented as such. Replace them with verified measurements and a source URL in the admin dashboard.",
+  "categories": [
+    {
+      "name": "T-Shirts",
+      "slug": "t-shirts",
+      "description": "Short-sleeve knit tops, the most common first purchase.",
+      "measurement_note": "Chest measured across the fullest part of the garment and doubled. Length is from the high point of the shoulder to the hem.",
+      "sort_order": 1
+    },
+    {
+      "name": "Casual Shirts",
+      "slug": "casual-shirts",
+      "description": "Relaxed woven shirts for everyday wear.",
+      "measurement_note": "Chest measured flat and doubled; sleeve measured from the shoulder seam to the cuff.",
+      "sort_order": 2
+    },
+    {
+      "name": "Formal Shirts",
+      "slug": "formal-shirts",
+      "description": "Structured shirts cut closer to the body.",
+      "measurement_note": "Chest measured flat and doubled. Shoulder is seam to seam across the back.",
+      "sort_order": 3
+    },
+    {
+      "name": "Hoodies",
+      "slug": "hoodies",
+      "description": "Fleece-backed tops with a hood and heavier construction.",
+      "measurement_note": "Chest measured flat and doubled, with the garment laid flat and not stretched.",
+      "sort_order": 4
+    },
+    {
+      "name": "Sweatshirts",
+      "slug": "sweatshirts",
+      "description": "Crew-neck fleece tops.",
+      "measurement_note": "Chest measured flat and doubled; ribbed cuffs are not stretched.",
+      "sort_order": 5
+    }
+  ],
+  "brands": [
+    {"name": "H&M", "slug": "hm", "country": "Sweden", "website": "https://www2.hm.com", "chest_scale": 1.0, "shoulder_delta": 0.0, "length_delta": 0.0, "signature_fit": "relaxed"},
+    {"name": "Zara", "slug": "zara", "country": "Spain", "website": "https://www.zara.com", "chest_scale": 0.98, "shoulder_delta": -0.5, "length_delta": 0.0, "signature_fit": "slim"},
+    {"name": "Uniqlo", "slug": "uniqlo", "country": "Japan", "website": "https://www.uniqlo.com", "chest_scale": 0.99, "shoulder_delta": -0.2, "length_delta": 0.5, "signature_fit": "oversized"},
+    {"name": "Levi's", "slug": "levis", "country": "United States", "website": "https://www.levi.com", "chest_scale": 1.01, "shoulder_delta": 0.3, "length_delta": 0.0, "signature_fit": "relaxed"},
+    {"name": "Pepe Jeans", "slug": "pepe-jeans", "country": "United Kingdom", "website": "https://www.pepejeans.com", "chest_scale": 0.97, "shoulder_delta": -0.5, "length_delta": -0.5, "signature_fit": "slim"},
+    {"name": "Nike", "slug": "nike", "country": "United States", "website": "https://www.nike.com", "chest_scale": 1.02, "shoulder_delta": 0.5, "length_delta": 0.5, "signature_fit": "athletic"},
+    {"name": "Adidas", "slug": "adidas", "country": "Germany", "website": "https://www.adidas.com", "chest_scale": 1.01, "shoulder_delta": 0.4, "length_delta": 0.0, "signature_fit": "straight"},
+    {"name": "Roadster", "slug": "roadster", "country": "India", "website": "https://www.myntra.com/roadster", "chest_scale": 1.0, "shoulder_delta": 0.0, "length_delta": -0.5, "signature_fit": "slim"}
+  ],
+  "base_grid": {
+    "_comment": "Regular fit, men's tops, finished garment measurements in centimetres.",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "chest_cm": [94, 100, 106, 112, 118, 124],
+    "shoulder_cm": [41, 43, 45, 47, 49, 51],
+    "waist_cm": [90, 96, 102, 108, 114, 120],
+    "length_cm": [66, 68, 71, 73, 75, 77]
+  },
+  "category_profile": {
+    "t-shirts": {"chest_delta": 0.0, "waist_delta": 0.0, "shoulder_delta": 0.0, "length_delta": 0.0, "sleeve_cm": 21.0},
+    "casual-shirts": {"chest_delta": 2.0, "waist_delta": 2.0, "shoulder_delta": 0.5, "length_delta": 4.0, "sleeve_cm": 61.0},
+    "formal-shirts": {"chest_delta": 0.0, "waist_delta": 1.0, "shoulder_delta": 0.5, "length_delta": 3.0, "sleeve_cm": 62.0},
+    "hoodies": {"chest_delta": 6.0, "waist_delta": 5.0, "shoulder_delta": 1.5, "length_delta": 6.0, "sleeve_cm": 63.0},
+    "sweatshirts": {"chest_delta": 4.0, "waist_delta": 3.0, "shoulder_delta": 1.0, "length_delta": 5.0, "sleeve_cm": 62.0}
+  },
+  "fit_delta": {
+    "_comment": "Offsets applied to the regular-fit base row to build each fit variant.",
+    "regular": {"chest": 0.0, "waist": 0.0, "shoulder": 0.0, "length": 0.0, "sleeve": 0.0},
+    "slim": {"chest": -5.0, "waist": -5.0, "shoulder": -1.0, "length": -1.0, "sleeve": 0.0},
+    "relaxed": {"chest": 7.0, "waist": 8.0, "shoulder": 2.0, "length": 2.0, "sleeve": 1.0},
+    "oversized": {"chest": 15.0, "waist": 14.0, "shoulder": 4.0, "length": 3.0, "sleeve": 2.0},
+    "athletic": {"chest": 3.0, "waist": -7.0, "shoulder": 1.0, "length": 0.0, "sleeve": 0.0},
+    "straight": {"chest": 1.0, "waist": 0.0, "shoulder": 1.0, "length": 0.5, "sleeve": 0.0},
+    "boxy": {"chest": 11.0, "waist": 11.0, "shoulder": 3.0, "length": -3.0, "sleeve": 0.0},
+    "skinny": {"chest": -7.0, "waist": -7.0, "shoulder": -1.5, "length": -1.0, "sleeve": 0.0}
+  },
+  "product_names": {
+    "t-shirts": ["Essential Cotton Tee", "Dropped-Shoulder Tee"],
+    "casual-shirts": ["Everyday Oxford Shirt", "Weekend Overshirt"],
+    "formal-shirts": ["Tailored Poplin Shirt", "Slim Dress Shirt"],
+    "hoodies": ["Heavyweight Pullover Hoodie", "Fleece Zip Hoodie"],
+    "sweatshirts": ["Crew Neck Sweatshirt", "Brushed Fleece Crew"]
+  }
+}
