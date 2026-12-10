@@ -43,7 +43,12 @@ export function QuickFitCheck({ compact = false }: { compact?: boolean }) {
         if (!active) return;
         setBrands(brandList);
         setCategories(categoryList);
-        setBrandSlug((current) => current || brandList[0]?.slug || "");
+        setBrandSlug((current) => {
+          if (current) return current;
+          // Lead with H&M: it is the example most people can check against a
+          // garment they already own.
+          return brandList.find((brand) => brand.slug === "hm")?.slug ?? brandList[0]?.slug ?? "";
+        });
       })
       .catch(() => undefined);
     return () => {
