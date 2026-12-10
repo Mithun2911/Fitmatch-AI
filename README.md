@@ -7,7 +7,7 @@
 ![License](https://img.shields.io/github/license/Mithun2911/Fitmatch-AI?color=black)
 ![Python](https://img.shields.io/badge/python-3.11%2B-black)
 ![React](https://img.shields.io/badge/react-18-black)
-![Tests](https://img.shields.io/badge/backend%20tests-36-black)
+![Tests](https://img.shields.io/badge/backend%20tests-54-black)
 
 [**Live showcase**](https://fitmatch-ai-49148f.freebuff.site) ·
 [How the engine decides](docs/recommendation-engine.md) ·
@@ -24,6 +24,28 @@ arithmetic, the alternatives and an honest confidence indicator.
 > a guarantee of fit.
 
 ![FitMatch AI landing page](docs/screenshots/landing.png)
+
+## Free size check — no account
+
+A visitor does not need an account to get an answer. The hero of the landing
+page is a check with two inputs and a brand picker:
+
+```http
+POST /api/quick-fit
+{ "brand_slug": "hm", "chest": 40, "waist": 34, "unit": "in" }
+```
+
+The answer names the size and the cut — *"H&M size L in Regular Fit suits a 40
+inch chest"* — then shows the same brand's other cuts with their sizes, a plain
+reason, the chart row it used, and a close-call note when the waist disagrees
+with the chest. If no stored row sits close to the chest, it says so and reports
+the nearest row instead of guessing.
+
+![Free size check](docs/screenshots/free-size-check-result.png)
+
+No token, no profile, no write: the endpoint reads chart rows and returns maths.
+The detailed flow (saved history, cross-brand comparison, feedback) is still
+available behind sign-in for anyone who wants it.
 
 ---
 

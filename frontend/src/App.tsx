@@ -7,6 +7,7 @@ import Admin from "@/pages/Admin";
 import Compare from "@/pages/Compare";
 import Dashboard from "@/pages/Dashboard";
 import FindMySize from "@/pages/FindMySize";
+import FitCheck from "@/pages/FitCheck";
 import FitGuide from "@/pages/FitGuide";
 import Landing from "@/pages/Landing";
 import Login from "@/pages/Login";
@@ -25,6 +26,7 @@ export default function App() {
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
           <Route path="/fit-guide" element={<FitGuide publicView />} />
+          <Route path="/fit-check" element={<FitCheck />} />
 
           <Route element={<ProtectedRoute />}>
             <Route path="/app" element={<AppShell />}>

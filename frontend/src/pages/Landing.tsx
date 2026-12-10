@@ -3,8 +3,8 @@ import { Link } from "react-router-dom";
 import {
   ArrowRight,
   BookOpen,
-  Check,
   GitCompare,
+  Lock,
   Ruler,
   ScanSearch,
   ShieldCheck,
@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 
 import { FitSilhouette } from "@/components/FitSilhouette";
+import { QuickFitCheck } from "@/components/QuickFitCheck";
 import { SiteHeader } from "@/components/SiteHeader";
 import { ButtonLink, Logo } from "@/components/shared";
 import { Badge } from "@/components/ui/feedback";
@@ -23,18 +24,18 @@ import type { Brand } from "@/types";
 const STEPS = [
   {
     icon: Ruler,
-    title: "Enter your measurements",
-    body: "Chest, shoulder, waist and height are enough to start. Add hips, neck and sleeve whenever you like.",
+    title: "Two numbers",
+    body: "Chest and waist, in inches or centimetres. Decimals are fine — 39.5 is a real measurement.",
   },
   {
     icon: ScanSearch,
-    title: "Pick a brand and category",
+    title: "Pick a brand",
     body: "FitMatch reads that brand's finished garment measurements — the actual numbers, not its size label.",
   },
   {
     icon: Shirt,
     title: "Get a size and the reasoning",
-    body: "See the ease at your chest and shoulder, the alternatives either side, and why the recommendation won.",
+    body: "See the size, the cut, the other cuts on that chart, and the row the answer came from.",
   },
 ];
 
@@ -92,44 +93,37 @@ export default function Landing({ section }: { section?: string }) {
     }
   }, [section]);
 
-  const primary = user ? "/app/find-my-size" : "/register";
-
   return (
     <div className="min-h-screen bg-background">
       <SiteHeader />
 
       <main>
-        {/* Hero */}
+        {/* Hero: the check is the first thing on the page */}
         <section className="relative overflow-hidden border-b border-border">
-          <div className="container grid gap-12 py-16 lg:grid-cols-[1.05fr_0.95fr] lg:py-24">
-            <div className="flex flex-col justify-center gap-7 animate-slide-up">
+          <div className="container grid gap-10 py-12 lg:grid-cols-[0.95fr_1.05fr] lg:gap-12 lg:py-16">
+            <div className="flex flex-col justify-center gap-6 animate-slide-up">
               <Badge variant="outline" className="w-fit gap-1.5 py-1">
                 <Sparkles className="h-3 w-3" aria-hidden />
-                Explainable size intelligence
+                Free size check · no sign-up
               </Badge>
 
-              <h1 className="max-w-[18ch] text-[40px] font-semibold leading-[1.05] tracking-tight sm:text-6xl">
+              <h1 className="max-w-[18ch] text-[40px] font-semibold leading-[1.05] tracking-tight sm:text-5xl">
                 Your size isn't <span className="italic">one</span> size.
               </h1>
 
               <p className="max-w-lg text-[15px] leading-relaxed text-muted-foreground sm:text-base">
-                A Medium at H&amp;M is not a Medium at Zara. FitMatch compares each brand's
-                actual garment measurements with your body and your preferred fit — then shows
-                you exactly why a size is the right one.
+                A Medium at H&amp;M is not a Medium at Zara. Enter your chest and waist, pick a
+                brand, and FitMatch tells you which size and which cut to buy — and shows the
+                chart row it used.
               </p>
 
-              <div className="flex flex-wrap items-center gap-3">
-                <ButtonLink to={primary} size="lg">
-                  Find my size
-                  <ArrowRight className="h-4 w-4" />
-                </ButtonLink>
-                <ButtonLink to={user ? "/app/compare" : "/how-it-works"} variant="outline" size="lg">
-                  <GitCompare className="h-4 w-4" />
-                  Compare brands
-                </ButtonLink>
-              </div>
+              <p className="flex items-start gap-2 text-[12.5px] leading-relaxed text-muted-foreground">
+                <Lock className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden />
+                No account, no email, no saved profile. Your numbers are used for the answer and
+                nothing is stored.
+              </p>
 
-              <dl className="mt-2 flex flex-wrap gap-x-10 gap-y-4 border-t border-border pt-6">
+              <dl className="flex flex-wrap gap-x-10 gap-y-4 border-t border-border pt-6">
                 <div>
                   <dt className="text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
                     Brands
@@ -155,48 +149,7 @@ export default function Landing({ section }: { section?: string }) {
               </dl>
             </div>
 
-            <div className="relative animate-fade-in">
-              <div className="rounded-3xl border border-border bg-muted/40 p-5 sm:p-7">
-                <div className="flex items-center justify-between">
-                  <p className="eyebrow">Fit spectrum</p>
-                  <span className="text-[11px] text-muted-foreground">ease over the chest</span>
-                </div>
-
-                <div className="mt-6 grid grid-cols-3 gap-3">
-                  {[
-                    { key: "slim", label: "Slim", range: "3–10 cm" },
-                    { key: "regular", label: "Regular", range: "9–18 cm" },
-                    { key: "oversized", label: "Oversized", range: "22–36 cm" },
-                  ].map((item) => (
-                    <div
-                      key={item.key}
-                      className="rounded-2xl border border-border bg-background p-3 text-center"
-                    >
-                      <div className="mx-auto h-24 w-full">
-                        <FitSilhouette fit={item.key} />
-                      </div>
-                      <p className="mt-2 text-[13px] font-medium">{item.label}</p>
-                      <p className="text-[11px] text-muted-foreground">{item.range}</p>
-                    </div>
-                  ))}
-                </div>
-
-                <div className="mt-5 space-y-2.5 rounded-2xl border border-border bg-background p-4">
-                  <p className="text-[12px] font-medium">What FitMatch compares</p>
-                  {[
-                    "Finished chest circumference → your chest",
-                    "Garment shoulder width → your shoulder",
-                    "Body length → a length target for your height",
-                    "Declared fit label → the fit you actually want",
-                  ].map((line) => (
-                    <p key={line} className="flex items-start gap-2 text-[12px] text-muted-foreground">
-                      <Check className="mt-0.5 h-3 w-3 shrink-0 text-foreground" aria-hidden />
-                      {line}
-                    </p>
-                  ))}
-                </div>
-              </div>
-            </div>
+            <QuickFitCheck />
           </div>
         </section>
 
@@ -206,7 +159,7 @@ export default function Landing({ section }: { section?: string }) {
             <div className="max-w-2xl space-y-3">
               <p className="eyebrow">How it works</p>
               <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">
-                Three inputs, one honest answer.
+                Two inputs, one honest answer.
               </h2>
               <p className="text-[15px] leading-relaxed text-muted-foreground">
                 No photos, no guessing, no black box. The engine is arithmetic you can audit —
@@ -289,8 +242,8 @@ export default function Landing({ section }: { section?: string }) {
                 FitMatch is not a chatbot and does not claim to be AI magic. It is a transparent
                 measurement-matching engine with a clear confidence indicator.
               </p>
-              <ButtonLink to={primary} variant="outline" className="mt-2">
-                Start with your measurements
+              <ButtonLink to="/fit-check" variant="outline" className="mt-2">
+                Run a free size check
                 <ArrowRight className="h-4 w-4" />
               </ButtonLink>
             </div>
@@ -359,19 +312,19 @@ export default function Landing({ section }: { section?: string }) {
                   Ready when you are
                 </p>
                 <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">
-                  Stop guessing. Start measuring.
+                  Stop guessing. Start with two numbers.
                 </h2>
                 <p className="text-[15px] leading-relaxed text-background/70">
-                  Two minutes of measuring now saves a return later. Add your numbers once and
-                  every brand in the catalog becomes readable.
+                  Chest and waist are enough for a size at any brand in the catalog. Add the
+                  rest later if you want the detailed comparison.
                 </p>
                 <div className="flex flex-wrap gap-3 pt-2">
                   <ButtonLink
-                    to={primary}
+                    to="/fit-check"
                     size="lg"
                     className="bg-background text-foreground hover:bg-background/90"
                   >
-                    {user ? "Find my size" : "Create your profile"}
+                    Check my size
                     <ArrowRight className="h-4 w-4" />
                   </ButtonLink>
                   <ButtonLink
@@ -382,6 +335,16 @@ export default function Landing({ section }: { section?: string }) {
                   >
                     Read the fit guide
                   </ButtonLink>
+                  {user && (
+                    <ButtonLink
+                      to="/app"
+                      size="lg"
+                      variant="ghost"
+                      className="text-background hover:bg-background/10"
+                    >
+                      Open dashboard
+                    </ButtonLink>
+                  )}
                 </div>
               </div>
             </div>
@@ -399,14 +362,14 @@ export default function Landing({ section }: { section?: string }) {
             </p>
           </div>
           <div className="flex flex-wrap gap-x-8 gap-y-2 text-[12px] text-muted-foreground">
+            <Link to="/fit-check" className="hover:text-foreground">
+              Size check
+            </Link>
             <Link to="/fit-guide" className="hover:text-foreground">
               Fit guide
             </Link>
             <Link to="/login" className="hover:text-foreground">
               Sign in
-            </Link>
-            <Link to="/register" className="hover:text-foreground">
-              Create account
             </Link>
             <a href="/docs" className="hover:text-foreground">
               API docs

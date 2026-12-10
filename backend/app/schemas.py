@@ -6,7 +6,7 @@ import re
 from datetime import datetime
 from typing import Annotated, Any, Literal
 
-from pydantic import AfterValidator, BaseModel, ConfigDict, Field, field_validator
+from pydantic import AfterValidator, BaseModel, ConfigDict, Field, field_validator, model_validator
 
 from app.services.fit_reference import FIT_KEYS, normalise_fit_key
 
@@ -225,6 +225,37 @@ class RecommendationRequest(BaseModel):
     fit_type: str | None = None
     preferred_fit: str | None = None
     save: bool = True
+
+
+class QuickFitRequest(BaseModel):
+    """The signup-free check: two body numbers and a brand, nothing else."""
+
+    chest: float = Field(gt=0, le=250, description="Chest circumference around the fullest part.")
+    waist: float | None = Field(default=None, gt=0, le=250)
+    unit: Unit = "in"
+    brand_id: int | None = None
+    brand_slug: str | None = None
+    category_id: int | None = None
+    category_slug: str | None = None
+    gender: Gender = "men"
+
+    @model_validator(mode="after")
+    def _plausible_inputs(self) -> "QuickFitRequest":
+        if self.brand_id is None and not (self.brand_slug or "").strip():
+            raise ValueError("Choose a brand to check against.")
+        limits = (20.0, 80.0) if self.unit == "in" else (50.0, 200.0)
+        label = "inches" if self.unit == "in" else "centimetres"
+        if not limits[0] <= self.chest <= limits[1]:
+            raise ValueError(
+                f"Chest must be between {limits[0]:g} and {limits[1]:g} {label}. "
+                "Check the unit you measured in."
+            )
+        if self.waist is not None and not limits[0] <= self.waist <= limits[1]:
+            raise ValueError(
+                f"Waist must be between {limits[0]:g} and {limits[1]:g} {label}, "
+                "or left empty."
+            )
+        return self
 
 
 class CompareRequest(BaseModel):

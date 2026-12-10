@@ -28,6 +28,7 @@
           <span>FitMatch <em>AI</em></span>
         </a>
         <nav aria-label="Sections">
+          <a href="#check">Size check</a>
           <a href="#demo">Live demo</a>
           <a href="#how">How it works</a>
           <a href="#engineering">Engineering</a>
@@ -42,28 +43,80 @@
 
     <main id="main">
       <section class="hero" id="top">
-        <div class="wrap">
-          <p class="eyebrow">Size recommendation · React + FastAPI</p>
-          <h1>
-            Buy the right size<br />
-            <span class="serif">the first time.</span>
-          </h1>
-          <p class="lede">
-            A Medium at H&amp;M is not a Medium at Zara. FitMatch AI compares your
-            measurements against each brand's <em>finished garment</em> measurements
-            and tells you which size to buy — with the centimetres, the scoring and
-            an honest confidence figure attached.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-solid" href="#demo">Try the demo<svg viewBox="0 0 16 16" aria-hidden="true" width="14" height="14"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-            <a class="btn btn-ghost" href="#how">See how it decides</a>
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Free size check · no sign-up</p>
+            <h1>
+              Buy the right size<br />
+              <span class="serif">the first time.</span>
+            </h1>
+            <p class="lede">
+              A Medium at H&amp;M is not a Medium at Zara. Type your chest and waist,
+              pick a brand, and FitMatch AI tells you which size and which cut to buy —
+              then shows the chart row it used. No account, no email, nothing stored.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-solid" href="#demo">See all eight brands<svg viewBox="0 0 16 16" aria-hidden="true" width="14" height="14"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+              <a class="btn btn-ghost" href="#how">See how it decides</a>
+            </div>
+            <ul class="chips" aria-label="Project facts">
+              <li>53 backend tests</li>
+              <li>8 brands · 480 chart rows</li>
+              <li>Engine is pure &amp; deterministic</li>
+              <li>MIT licensed</li>
+            </ul>
           </div>
-          <ul class="chips" aria-label="Project facts">
-            <li>36 backend tests</li>
-            <li>8 brands · 480 chart rows</li>
-            <li>Engine is pure &amp; deterministic</li>
-            <li>MIT licensed</li>
-          </ul>
+
+          <div class="qf" id="check">
+            <div class="qf-head">
+              <div>
+                <p class="eyebrow">Free size check</p>
+                <h2>Your chest, your waist, one brand.</h2>
+              </div>
+              <span class="qf-lock">No sign-up</span>
+            </div>
+
+            <form class="qf-form" id="qf-form">
+              <div class="qf-row">
+                <label class="qf-field">
+                  <span>Chest</span>
+                  <span class="qf-input">
+                    <input id="qf-chest" type="number" inputmode="decimal" step="0.5" min="20" max="80" placeholder="40" required />
+                    <i id="qf-unit-1">in</i>
+                  </span>
+                </label>
+                <label class="qf-field">
+                  <span>Waist <em>optional</em></span>
+                  <span class="qf-input">
+                    <input id="qf-waist" type="number" inputmode="decimal" step="0.5" min="20" max="80" placeholder="34" />
+                    <i id="qf-unit-2">in</i>
+                  </span>
+                </label>
+              </div>
+
+              <div class="qf-row">
+                <label class="qf-field">
+                  <span>Brand</span>
+                  <select id="qf-brand"></select>
+                </label>
+                <label class="qf-field">
+                  <span>Type of top</span>
+                  <select id="qf-category"></select>
+                </label>
+              </div>
+
+              <div class="qf-actions">
+                <div class="qf-unit" role="group" aria-label="Unit">
+                  <button type="button" data-unit="in" aria-pressed="true">Inches</button>
+                  <button type="button" data-unit="cm" aria-pressed="false">Centimetres</button>
+                </div>
+                <button class="btn btn-solid" type="submit">Get my size</button>
+              </div>
+              <p class="qf-note">No account, no email, nothing stored.</p>
+            </form>
+
+            <div class="qf-result" id="qf-result" aria-live="polite"></div>
+          </div>
         </div>
       </section>
 
@@ -92,8 +145,9 @@
             <h2>The engine, answering for eight brands at once</h2>
             <p class="section-sub">
               Pick a body and a fit. Every size, score and sentence below came out of
-              the Python engine in this repository — these are captured answers, not
-              rules re-implemented in the browser.
+              the Python engine in this repository — these are captured answers. The
+              check above uses the same engine and the same stored chart rows; a parity
+              script replays recorded API answers through it on every build.
             </p>
           </header>
 
@@ -134,7 +188,7 @@
             <li>
               <span class="step-n">01</span>
               <h3>Collect the body</h3>
-              <p>Chest, shoulder, waist and height — typed in inches or centimetres and normalised to cm server-side.</p>
+              <p>Chest and waist — typed in inches or centimetres, normalised to centimetres, and used for that answer only.</p>
             </li>
             <li>
               <span class="step-n">02</span>
@@ -244,7 +298,7 @@
           <div class="eng-grid">
             <article>
               <h3>Deterministic core</h3>
-              <p>The engine takes a body and chart rows and returns a payload. Same input, same output — which is why 36 tests can pin its behaviour exactly.</p>
+              <p>The engine takes a body and chart rows and returns a payload. Same input, same output — which is why 53 tests can pin its behaviour exactly.</p>
             </article>
             <article>
               <h3>Explanations are computed</h3>
@@ -321,6 +375,8 @@ cd frontend &amp;&amp; npm install &amp;&amp; npm run dev</code></pre>
       </div>
     </footer>
 
+    <script src="quick-fit.js"></script>
+    <script src="check.js"></script>
     <script src="app.js"></script>
   </body>
 </html>

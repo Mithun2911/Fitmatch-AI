@@ -320,3 +320,90 @@ h1, h2, h3 { line-height: 1.15; letter-spacing: -0.02em; margin: 0; }
   html { scroll-behavior: auto; }
   .btn:hover { transform: none; }
 }
+
+/* --- quick check ------------------------------------------------------ */
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.02fr 0.98fr;
+  gap: 44px;
+  align-items: start;
+}
+@media (max-width: 960px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+}
+
+.qf {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 22px;
+  box-shadow: 0 1px 2px rgba(11, 11, 12, 0.04);
+}
+.qf-head { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
+.qf-head .eyebrow { margin-bottom: 6px; }
+.qf-head h2 { font-size: 18px; }
+.qf-lock {
+  font-size: 11px; color: var(--muted); border: 1px solid var(--line);
+  border-radius: 999px; padding: 5px 10px; white-space: nowrap;
+}
+
+.qf-form { margin-top: 18px; display: grid; gap: 14px; }
+.qf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 420px) { .qf-row { grid-template-columns: 1fr; } }
+
+.qf-field { display: grid; gap: 6px; font-size: 13px; font-weight: 500; }
+.qf-field em { font-style: normal; color: var(--muted); font-weight: 400; font-size: 11px; }
+.qf-input { position: relative; display: block; }
+.qf-input input,
+.qf-field select {
+  width: 100%; height: 44px; border-radius: 12px; border: 1px solid var(--line);
+  background: #fff; font: inherit; font-size: 15px; color: var(--ink);
+  padding: 0 34px 0 12px;
+}
+.qf-field select { appearance: none; font-size: 14px; }
+.qf-input input:focus,
+.qf-field select:focus {
+  outline: none; border-color: #b9b9b3; box-shadow: 0 0 0 3px rgba(11, 11, 12, 0.06);
+}
+.qf-input i {
+  position: absolute; right: 12px; top: 50%; transform: translateY(-50%);
+  font-style: normal; font-size: 12px; color: var(--muted);
+}
+
+.qf-actions { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.qf-unit { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; }
+.qf-unit button {
+  border: 0; background: transparent; font: inherit; font-size: 12px; color: var(--muted);
+  padding: 6px 12px; border-radius: 999px; cursor: pointer;
+}
+.qf-unit button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.qf-note { margin: 0; font-size: 11px; color: var(--muted); text-align: center; }
+
+.qf-result:not(:empty) { margin-top: 18px; border-top: 1px solid var(--line); padding-top: 16px; }
+.qf-kicker {
+  margin: 0; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted);
+}
+.qf-headline { margin: 6px 0 0; font-size: 21px; font-weight: 600; line-height: 1.2; letter-spacing: -0.01em; }
+.qf-badges { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 12px; }
+.qf-tag {
+  font-size: 11.5px; border: 1px solid var(--line); border-radius: 999px;
+  padding: 4px 9px; color: var(--ink-soft); background: var(--alt);
+}
+.qf-tag.ok { color: var(--good); border-color: rgba(22, 101, 63, 0.25); background: rgba(22, 101, 63, 0.07); }
+.qf-tag.warn { color: var(--warn); border-color: rgba(138, 90, 16, 0.28); background: rgba(138, 90, 16, 0.08); }
+.qf-tag.sample { color: var(--muted); }
+
+.qf-reasons { margin: 0; padding-left: 16px; display: grid; gap: 6px; font-size: 13px; color: var(--ink-soft); }
+.qf-warn {
+  margin-top: 12px; border: 1px solid rgba(138, 90, 16, 0.28); background: rgba(138, 90, 16, 0.07);
+  color: var(--warn); border-radius: 12px; padding: 10px 12px; font-size: 12.5px; line-height: 1.5;
+}
+.qf-warn p { margin: 4px 0 0; }
+
+.qf-sub { margin: 16px 0 8px; font-size: 12px; font-weight: 600; }
+.qf-others { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.qf-cut { border: 1px solid var(--line); border-radius: 12px; padding: 10px; }
+.qf-cut.is-best { border-color: rgba(11, 11, 12, 0.28); background: var(--alt); }
+.qf-cut-head { display: flex; justify-content: space-between; gap: 8px; font-size: 12.5px; font-weight: 600; }
+.qf-cut p { margin: 4px 0 0; font-size: 11.5px; line-height: 1.5; color: var(--muted); }
+.qf-basis { margin: 14px 0 0; font-size: 11.5px; line-height: 1.55; color: var(--muted); }

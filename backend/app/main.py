@@ -13,7 +13,16 @@ from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 
 from app import __version__, models  # noqa: F401  (models register their tables)
-from app.api.routes import admin, auth, catalog, health, measurements, recommendations, users
+from app.api.routes import (
+    admin,
+    auth,
+    catalog,
+    health,
+    measurements,
+    quick_fit,
+    recommendations,
+    users,
+)
 from app.config import IS_PRODUCTION, USING_DEV_SECRET, settings
 from app.database import Base, SessionLocal, engine
 from app.seed import seed_all
@@ -92,7 +101,7 @@ async def validation_exception_handler(_request: Request, exc: RequestValidation
     )
 
 
-for module in (health, auth, users, measurements, catalog, recommendations, admin):
+for module in (health, auth, users, measurements, catalog, quick_fit, recommendations, admin):
     app.include_router(module.router, prefix=settings.api_prefix)
 
 

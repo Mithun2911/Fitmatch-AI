@@ -7,6 +7,7 @@ import { useAuth } from "@/context/AuthContext";
 import { cn } from "@/lib/utils";
 
 const LINKS = [
+  { to: "/fit-check", label: "Size check" },
   { to: "/how-it-works", label: "How it works" },
   { to: "/fit-guide", label: "Fit guide" },
   { to: "/#brands", label: "Brands" },
@@ -73,8 +74,8 @@ export function SiteHeader() {
               <ButtonLink to="/login" variant="ghost" size="sm">
                 Sign in
               </ButtonLink>
-              <ButtonLink to="/register" size="sm">
-                Get started
+              <ButtonLink to="/fit-check" size="sm">
+                Size check
               </ButtonLink>
             </>
           )}
@@ -120,8 +121,8 @@ export function SiteHeader() {
                   >
                     Sign in
                   </ButtonLink>
-                  <ButtonLink to="/register" size="sm" className="flex-1" onClick={() => setOpen(false)}>
-                    Get started
+                  <ButtonLink to="/fit-check" size="sm" className="flex-1" onClick={() => setOpen(false)}>
+                    Size check
                   </ButtonLink>
                 </>
               )}

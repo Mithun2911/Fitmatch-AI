@@ -174,6 +174,66 @@ export interface RecommendationResult {
   recommendation_id?: number | null;
 }
 
+export interface QuickFitFamily {
+  fit: string;
+  fit_label: string;
+  size: string;
+  recommended: boolean;
+  matched: boolean;
+  score_percent: number;
+  confidence: number;
+  confidence_label: string;
+  chest_cm: number | null;
+  waist_cm: number | null;
+  garment_chest: string;
+  chest_ease_cm: number | null;
+  room: string | null;
+  waist_ease_cm: number | null;
+  within_band: boolean;
+  minimum_room: string;
+  size_order: number;
+  chart_row_id: number | null;
+  data_quality: string;
+  source_url: string | null;
+  reason: string;
+  note?: string;
+}
+
+export interface QuickFitResponse {
+  matched: boolean;
+  headline: string | null;
+  message: string | null;
+  brand: { id: number; name: string; slug: string };
+  category: { id: number; name: string; slug: string };
+  signup_required: boolean;
+  request: {
+    chest: number | null;
+    waist: number | null;
+    unit: "in" | "cm";
+    chest_cm: number | null;
+    waist_cm: number | null;
+  };
+  best?: QuickFitFamily;
+  nearest?: QuickFitFamily;
+  reason?: string;
+  reasons?: string[];
+  close_call: { chest_size: string; waist_size: string; note: string } | null;
+  inputs_note: string;
+  other_fits: QuickFitFamily[];
+  basis: {
+    rows_compared: number;
+    fits_compared: number;
+    chart_row_id?: number | null;
+    chart_row_size?: string;
+    chart_row_fit?: string;
+    data_quality: string;
+    source_url?: string | null;
+    note: string;
+    [key: string]: unknown;
+  };
+  disclaimer: string;
+}
+
 export interface RecommendationResponse {
   brand: { id: number; name: string; slug: string };
   category: { id: number; name: string; slug: string };
